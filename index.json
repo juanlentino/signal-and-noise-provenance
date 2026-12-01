@@ -947,10 +947,10 @@
       "kind": "page",
       "slug": "about",
       "title": "About",
-      "version": 8,
-      "content_hash": "24148774a134564f0b9b5c076e1cd572636ea8de773bceb29af408ab63e41275",
-      "ots_status": "confirmed",
-      "bitcoin_block": 972571
+      "version": 9,
+      "content_hash": "7e7beb36643b20ce3ab24b88f4b391b3e0742f5255c9c75ea1dc121c8ebbbb7b",
+      "ots_status": "pending",
+      "bitcoin_block": null
     },
     {
       "note_uid": "5acfdf1d-5894-4353-bdd4-a2425ef21ef4",
