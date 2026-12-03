@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "algo": "sn-normalize-v2",
+    "author": "Juan Lentino",
+    "content": "Most songs reach a collecting society's database through a file. Publishers send their registrations in a format CISAC maintains for that purpose, and the format was built around a character set with no ñ in it.\n\nCommon Works Registration (CWR)\n\nThe file format publishers use to register songs, their writers and their splits with collecting societies. CISAC maintains it, and societies around the world accept it.\n\nWhat the format expects\n\nCISAC's user manual for the format describes a field in each file's header that tells the receiving society whether a non-ASCII character set appears anywhere in the file. ASCII is the basic English alphabet with digits and punctuation, and it has no ñ, no ç and no accented vowels. Under the manual's rule, a file that declares another character set and goes to a society that does not accept one should be rejected at validation.\n\nThe manual's own example of a non-ASCII character set is Chinese. Accented Latin letters fall outside ASCII just the same.\n\nThe format has newer versions, but the older ones remain in wide use. The MLC, the collective that administers mechanical licensing in the United States, lists version 2.1 in all its revisions and version 2.2 as the formats it accepts, with 3.1 still pending in its 2024 guide.\n\nOne writer, several spellings\n\nA publisher working with Latin American writers faces a practical choice on every file. Stripping the accents keeps the file valid everywhere and turns Peña into Pena and João into Joao. Keeping them risks a refusal from any society that reads only ASCII. Over a career, a writer can end up registered both ways, with the accented spelling at the society back home and a flattened one in files sent abroad.\n\nWhere a registration carries no identifier, the name is what matching has to work with, and Peña and Pena are two different strings. The authors' side of the region's royalties depends on matches like that one.\n\nThe number that holds the spellings together\n\nCISAC already runs the fix. Its IPI system gives each writer and publisher a globally unique identifier, administered by the Swiss society SUISA, and the system's user manual lists name types that include a different spelling and a standardized spelling beside the legal name. The registry expects a writer to exist under more than one spelling. It ties them together through the number, and only when the number is present.\n\nIPI name number\n\nThe number the IPI system uses to identify each name under which a writer or publisher is registered. A writer's collecting society can provide it.\n\nBefore the next registration\n\nAsk your society for every IPI name number you hold.\n\nPut the number on registrations, split sheets and any form that asks for it.\n\nCheck how each publisher and administrator spells your name in their files.\n\nWhen two records disagree on spelling, make sure both carry the number before arguing about the letters.\n\nNone of this restores an accent to a file that cannot carry it. What the number changes is whether the accent decides who gets paid.\n\nReferences\n\nCISAC. \"Common Works Registration User Manual.\" CWR11-1494, September 23, 2011. musicmark.com\n\nThe MLC. \"CWR User Guide.\" May 2024. themlc.com\n\nCISAC. \"IPI.\" Information services. Accessed November 2026. cisac.org\n\nCISAC. \"CIS-Net IPI User Manual.\" Version 5.02. cis-wiki.cisac.org",
+    "note_uid": "8b01b7fd-91f0-4e2b-ab3c-c87c9a8ed386",
+    "parent": null,
+    "published_at": "2026-12-03T16:26:09Z",
+    "title": "The accent falls off in transit",
+    "version": 1
+  },
+  "content_hash": "e6cf9b6403f462dca3f0cec450924fccf69d112cdf1c23c38f7ceba050cb2861",
+  "signature": "UnecL70zSpE8Fd8nx5KANDrrAc4/O6D8aWkefFy8phKU5r66wixTQTh48tGq435j8E6pE2nEJgWQyCPUja7ABA==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org"
+    ]
+  }
+}
