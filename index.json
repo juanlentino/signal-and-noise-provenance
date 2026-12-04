@@ -948,10 +948,11 @@
       "anchor": "per-note",
       "version": 1,
       "content_hash": "e6cf9b6403f462dca3f0cec450924fccf69d112cdf1c23c38f7ceba050cb2861",
-      "ots_status": "pending",
+      "bitcoin_block": 978651,
+      "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "pending",
-      "standalone_bitcoin_block": null
+      "standalone_ots_status": "confirmed",
+      "standalone_bitcoin_block": 978651
     }
   ],
   "pages": [
