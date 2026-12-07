@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "algo": "sn-normalize-v2",
+    "author": "Juan Lentino",
+    "content": "Pull up the credits for a current release and count the names. Now inventory the session that produced it: the sample pack, the preset bank, the purchased loop, the marketplace vocalist, the mixing template, the mastering chain somebody else designed, the generative render buried in a texture. The credits page and the inventory describe the same track and disagree about the size of its cast, and the disagreement is structural rather than sloppy. Forty hands is an ordinary number now; four fields is still the ordinary form.\n\nThe cast the schema imagined\n\nCredit formats descend from liner notes, and liner notes described a bounded world: a room of people who knew each other, working simultaneously, in roles stable enough to print. Producer, writer, engineer, featured artist.\n\nThe digital delivery formats inherited that shape wholesale, adding fields without questioning the frame, so the modern credit record is still a short list of known names in discrete roles, each name implicitly vouched for by a label or a society that knows who they are. The frame worked because the room enforced it. Nobody needed a field for a stranger's contribution when strangers could not contribute.\n\nEach assumption in that frame has stopped holding.\n\nThree assumptions that stopped holding\n\nThe cast. It is unbounded, because production assembles purchased and licensed work from strangers.\n\nThe timing. Participation is asynchronous, since the loop author contributed years before the session and will never know the track exists.\n\nThe names. They are not names. They are marketplace handles and storefront accounts, contributors no institution vouches for and no society has ever heard of.\n\nTruncated credits become unrecorded claims\n\nThe schema's response to overflow is truncation. Roles that fit the printed fields get recorded; everything else gets dropped or crushed into a miscellaneous credit, and the record looks clean precisely because of what it discarded. The discard is invisible at the moment it happens, since nobody audits a credits page against a session folder.\n\nThe loss is not sentimental. A dropped contributor is a claim that surfaces later with no record behind it, in the spot where the data needed to match songwriters to their money never existed, and the industry has already paid nine figures to learn what that gap costs at the settlement stage.\n\nThe kept names lose something subtler. A role label carries no weight. Producer covers the person who built ninety percent of the record and the person who attended two sessions, and the schema records them identically, which forces every downstream payment and dispute to reconstruct the difference from contracts and memory.\n\nSplitting evenly is the default for a plain reason: the record contains nothing that would justify any other split. The schema answers who was there, in categories, and stays silent on the only question money asks, which is how much of it was yours.\n\nTwo questions with no schema\n\nA credit structure sized for the actual cast would have to answer two questions the liner note never faced. How to name a contributor no institution stands behind, so that a marketplace handle can carry a claim as durably as a society member's name. And how to record weight, so that the record distinguishes the ninety percent producer from the two-session one without waiting for a lawsuit to do it.\n\nNeither question has a settled answer, and the second barely has a vocabulary. What exists so far is the inventory, growing with every release, and a schema that responds by printing a shorter and shorter fraction of the truth.",
+    "note_uid": "f92898d2-0c42-48e8-85b9-c7c18c1cd653",
+    "parent": null,
+    "published_at": "2026-12-07T21:40:34Z",
+    "title": "Credits were built for a smaller cast",
+    "version": 1
+  },
+  "content_hash": "0f0fb1c92e33ec081346eb083c8e4fdfa676cc3946556c21ccd16e46fe41fc73",
+  "signature": "oheVks+pWhgaAj3tR8vDG75GWmlNYf5+rAKY0x6Nf/7KJF3d+4RqOft3L1zRpbcq7zsREGZn6oyglMa1N109BQ==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org"
+    ]
+  }
+}
