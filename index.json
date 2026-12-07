@@ -953,6 +953,19 @@
       "anchored_version": 1,
       "standalone_ots_status": "confirmed",
       "standalone_bitcoin_block": 978651
+    },
+    {
+      "note_uid": "f92898d2-0c42-48e8-85b9-c7c18c1cd653",
+      "slug": "credits-were-built-for-a-smaller-cast",
+      "title": "Credits were built for a smaller cast",
+      "published_at": "2026-12-07T21:40:34Z",
+      "anchor": "per-note",
+      "version": 1,
+      "content_hash": "0f0fb1c92e33ec081346eb083c8e4fdfa676cc3946556c21ccd16e46fe41fc73",
+      "ots_status": "pending",
+      "anchored_version": 1,
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     }
   ],
   "pages": [
