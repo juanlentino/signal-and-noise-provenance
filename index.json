@@ -967,6 +967,19 @@
       "anchored_version": 1,
       "standalone_ots_status": "confirmed",
       "standalone_bitcoin_block": 979204
+    },
+    {
+      "note_uid": "900cce87-b537-4a44-99aa-b8da61a26c92",
+      "slug": "a-signed-record-meets-an-automated-claim",
+      "title": "A signed record meets an automated claim",
+      "published_at": "2026-12-11T20:41:37Z",
+      "anchor": "per-note",
+      "version": 1,
+      "content_hash": "a994e577add1f39557244d5e21ef96855939d2d534eefa5b99db23ef4eb37426",
+      "ots_status": "pending",
+      "anchored_version": 1,
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     }
   ],
   "pages": [
