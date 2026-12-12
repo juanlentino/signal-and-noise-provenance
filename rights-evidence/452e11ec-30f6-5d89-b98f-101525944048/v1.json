@@ -1,0 +1,185 @@
+{
+  "payload": {
+    "composed_at": "2026-12-09T18:12:07+00:00",
+    "crawling": {
+      "by_day": {
+        "2026-11-01": {
+          "reads": 37,
+          "train": 0
+        },
+        "2026-11-02": {
+          "reads": 6,
+          "train": 0
+        },
+        "2026-11-04": {
+          "reads": 5,
+          "train": 0
+        },
+        "2026-11-05": {
+          "reads": 3,
+          "train": 0
+        },
+        "2026-11-06": {
+          "reads": 35,
+          "train": 0
+        },
+        "2026-11-08": {
+          "reads": 4,
+          "train": 0
+        },
+        "2026-11-09": {
+          "reads": 5,
+          "train": 0
+        },
+        "2026-11-15": {
+          "reads": 20,
+          "train": 0
+        },
+        "2026-11-17": {
+          "reads": 53,
+          "train": 0
+        },
+        "2026-11-18": {
+          "reads": 11,
+          "train": 0
+        },
+        "2026-11-19": {
+          "reads": 7,
+          "train": 0
+        },
+        "2026-11-30": {
+          "reads": 1,
+          "train": 0
+        }
+      },
+      "by_surface": {
+        "archive": {
+          "html": 178,
+          "robots": 2,
+          "sitemap": 6,
+          "well-known": 1
+        }
+      },
+      "complete": true,
+      "reads": 187,
+      "train": 0,
+      "train_credited": 0
+    },
+    "family": "commoncrawl",
+    "identity": {
+      "basis": "claimed user agent",
+      "crawling": {
+        "reads": {
+          "unverifiable": 0,
+          "unverified": 187,
+          "verified": 0
+        },
+        "train": {
+          "unverifiable": 0,
+          "unverified": 0,
+          "verified": 0
+        }
+      },
+      "credited": "crawling.train_credited is crawling.train less the reads the sensor could check that failed the check: a crawler Cloudflare verifies that it did not verify, a client outside the vendor's own networks, or a network that sent 5 or more vendors' crawler names with none verified. Reads that could not be checked stay credited.",
+      "rights_files": "claimed user agent; the rights stream records no verification",
+      "verification": {
+        "since": "2026-09-27T15:49:59Z",
+        "source": "cloudflare verified bot category"
+      }
+    },
+    "kind": "rights-evidence",
+    "month": "2026-11",
+    "reservation": {
+      "signals": {
+        "license-xml": [
+          {
+            "block": 967762,
+            "content_hash": "e7f7cf77e06748e6a2b675ba8423fa821fb3eef5ebf5d3324a66d568f4d20119",
+            "valid_from": "2026-09-20T00:09:20Z",
+            "valid_to": null,
+            "version": 3
+          }
+        ],
+        "robots-txt": [
+          {
+            "block": 963662,
+            "content_hash": "7d2c712340f63795c008d419dad03d0fe6e6ae93807d5189ae3ed23fa2e868a4",
+            "valid_from": "2026-08-23T02:24:19Z",
+            "valid_to": null,
+            "version": 5
+          }
+        ],
+        "tdm-policy": [
+          {
+            "block": 967762,
+            "content_hash": "24c2ba599add41fa6410279af82601426d959c889965ee72c0805ca29238b474",
+            "valid_from": "2026-09-20T00:09:20Z",
+            "valid_to": null,
+            "version": 9
+          }
+        ],
+        "tdmrep-json": [
+          {
+            "block": 959348,
+            "content_hash": "421f88383938eeaf8882474c747d1f3cfcd7e51c5d89711fd3df98fc0071ec80",
+            "valid_from": "2026-07-24T02:34:12Z",
+            "valid_to": null,
+            "version": 1
+          }
+        ],
+        "webmcp-bridge": [
+          {
+            "block": 967489,
+            "content_hash": "aebb3b6755a16f045d742e4744ce2621988af9eb27be9bb3039cc75de8984fd3",
+            "valid_from": "2026-09-18T02:51:39Z",
+            "valid_to": null,
+            "version": 5
+          }
+        ]
+      },
+      "window": {
+        "end": "2026-11-30T23:59:59Z",
+        "start": "2026-11-01T00:00:00Z"
+      }
+    },
+    "retrieval_reads": {
+      "by_path": {},
+      "by_purpose": {},
+      "complete": true,
+      "first": "",
+      "last": "",
+      "reads": 0
+    },
+    "rights_reads": {
+      "by_path": {},
+      "by_purpose": {},
+      "complete": true,
+      "first": "",
+      "last": "",
+      "reads": 0
+    },
+    "schema": 2,
+    "sensor": {
+      "taxonomy": "1.6.1",
+      "version": "1.40.1"
+    },
+    "site": "https://juanlentino.com",
+    "unlabelled_reads": {
+      "by_path": {},
+      "by_purpose": {},
+      "complete": true,
+      "first": "",
+      "last": "",
+      "reads": 0
+    }
+  },
+  "content_hash": "2f4cef98a879ed169254640362cac02890496d805bfb70ee6c90f0180f18dd8b",
+  "signature": "Z9hg/RrabA0CdDzXx1oYw1V3X7RYs35PK3yw9N31ORwRTpmDCCOsq8IRFmJSWtU2SN0WOIova/dgbIzu2+3KCA==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org"
+    ]
+  }
+}
