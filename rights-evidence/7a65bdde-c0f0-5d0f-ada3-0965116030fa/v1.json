@@ -173,9 +173,10 @@
   "signature": "gHouexVY09pMPIkoydRYR8OciRvJniGrNWnLtKePmbczJeDnQyRU68Hbx402TE19L6xWWB+O1KnLUemIJ0gCBg==",
   "pubkey_id": "sn-ed25519-2026-07",
   "ots": {
-    "status": "pending",
+    "status": "confirmed",
     "calendars": [
       "alice.btc.calendar.opentimestamps.org"
-    ]
+    ],
+    "bitcoin_block": 979876
   }
 }
