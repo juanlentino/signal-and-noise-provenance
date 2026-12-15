@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "algo": "sn-normalize-v2",
+    "author": "Juan Lentino",
+    "content": "On May 23, 1982, the Central London branch of the Musicians' Union voted to ask for a ban on synthesizers, drum machines, and any electronic device capable of reproducing the sound of a conventional instrument. The immediate trigger was a Barry Manilow tour that had replaced its string section with synth players. The motion never became union policy. The executive committee replaced it with something softer that November, and the players it was aimed at went off and founded an organization of their own.\n\nThe fear behind the synthesizer ban was correct\n\nThe fear underneath it was correct, and that part goes missing whenever the story gets retold as a joke about people who did not understand progress. The Yamaha DX7 arrived the following year and put credible strings, brass, marimba and electric piano inside one keyboard that a single player could operate. Session musicians who had been hired for advertising work and television scoring were displaced, and they did not get that work back later.\n\nSo the branch was not wrong about what was coming. It was wrong about the instrument it reached for.\n\nI arrived after the settlement\n\nThe same shape repeated one technology later, and this one reorganized the room I work in.\n\nInto the studio\n\n1989. Sound Tools reaches the Macintosh.\n\n1991. Pro Tools follows, four channels for around six thousand dollars, and for most of the decade it sits beside tape rather than replacing it.\n\n1997. Around then, the migration through professional studios lands.\n\nWhat went with it was not a sound. It was an arrangement: the tape op, the assistant, the second engineer, the players tracking together because tracking together was the only way the work could be done. My entire career sits inside what replaced that, which is files moving between people who are rarely in the same building, on a schedule nobody shares. The tools save me real time on the deterministic parts of the job and the delivery discipline around them is boring on purpose. None of that feels like a loss to me, and not feeling it is the whole point. The person whose seat paid for the arrangement is not the person working inside it afterward.\n\nThe other instrument\n\nProhibition was one available answer. There was a second one, and it is the one still operating.\n\nA · Prohibition\n\nKeep the device out\n\nAimed at the equipment. Never adopted as policy, and it produced a breakaway union of the people it was written against.\n\nB · Definition\n\nBring the operator in\n\nAimed at the agreement. Still operative text, and it pays scale to the person driving the machine.\n\nThe American Federation of Musicians' recording agreement treats anyone who causes a computer, sequencer, synthesizer or other instrument to produce a performance for a record as an instrumental musician under that agreement. It makes no difference whether the performance came from a piano keyboard, a typing keyboard, a mouse or some other controller. The union that had spent decades fighting the machine wrote the person operating it into the definition of the thing it exists to protect.\n\nReferences\n\nMusicians' Union. The Musicians' Union: A History, 1893–2013, 1981–1990. muhistory.com\n\nMix. \"1991 Digidesign Pro Tools.\" September 1, 2006. Sound Tools announced January 20, 1989; Pro Tools 1991, priced from $5,995. mixonline.com\n\nAmerican Federation of Musicians. Sound Recording Labor Agreement. afm.org",
+    "note_uid": "77a5b224-3886-4ee3-abd4-993177f4591f",
+    "parent": null,
+    "published_at": "2026-12-15T20:17:43Z",
+    "title": "The ban failed and the definition held",
+    "version": 1
+  },
+  "content_hash": "1678e20d031bce306d378926250ca062a8f68c4769891be4456ed146bed756a5",
+  "signature": "FbYP0OEoHAzVQLu6EtYvcRk4FxDIqVKDBw4Xv/G6IwFtb2aUWcFXtrABFXW8UU5IPN6mKrKl7HTlFfZT2J4bDQ==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org"
+    ]
+  }
+}
