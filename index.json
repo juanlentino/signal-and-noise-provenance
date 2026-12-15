@@ -981,6 +981,19 @@
       "anchored_version": 1,
       "standalone_ots_status": "confirmed",
       "standalone_bitcoin_block": 979731
+    },
+    {
+      "note_uid": "77a5b224-3886-4ee3-abd4-993177f4591f",
+      "slug": "the-ban-failed-and-the-definition-held",
+      "title": "The ban failed and the definition held",
+      "published_at": "2026-12-15T20:17:43Z",
+      "anchor": "per-note",
+      "version": 1,
+      "content_hash": "1678e20d031bce306d378926250ca062a8f68c4769891be4456ed146bed756a5",
+      "ots_status": "pending",
+      "anchored_version": 1,
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     }
   ],
   "pages": [
