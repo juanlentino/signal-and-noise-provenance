@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "algo": "sn-normalize-v2",
+    "author": "Juan Lentino",
+    "content": "The word Latin does a lot of work in the music business, and the organizations that count Latin music do not agree on what it covers. I vote in the Latin GRAMMYs, and the rules I vote under draw the line in a different place from the charts, which draw it somewhere other than the industry's revenue reports.\n\nTwo rules about language\n\nFor the Latin GRAMMY Awards, language decides. The category definitions for the current awards year say a song must contain at least 60 percent of its lyric content in Spanish or Portuguese, with other languages and dialects of Ibero-America accepted at the committees' discretion. Albums apply the same test to 60 percent of their songs. The pop, rock, tropical and regional Mexican fields, among others, take Spanish, while the Portuguese-language fields take Portuguese.\n\nBillboard goes by language too, with a narrower rule. When it rebuilt its Latin songs chart in 2012, it said the chart would measure Spanish-language songs exclusively, and it defined Latin albums as those predominantly in Spanish. Portuguese does not appear in that definition.\n\nThe same 2012 announcement kept stations with bilingual playlists off Billboard's Latin radio panels, because those playlists did not include enough records in Spanish.\n\nOne rule about money\n\nIFPI, which reports recorded music revenue worldwide, does not ask what language anything is in. Its Latin America is a region, and its figures count the money earned in the region's markets. Brazil, a Portuguese-speaking country, is the region's largest market and ranked eighth in the world in 2025, two places ahead of Mexico.\n\nWho is countingWhere the line fallsDoes Portuguese count?Latin Recording AcademyAt least 60 percent of the lyrics in Spanish or PortugueseYes, in its own fieldsBillboard Latin chartsSpanish-language songs; albums predominantly in SpanishNot namedIFPIRevenue earned in the region's markets, in any languageYes, Brazil is the largest marketThree organizations, three definitions of Latin music\n\nWhat a catalog should record\n\nA Portuguese-language hit from São Paulo can win a Latin GRAMMY and counts toward IFPI's Latin America, yet under the definition Billboard published in 2012 it sits outside the Latin chart. A Spanish-language single by an artist based in Miami can top that chart and qualify for the Latin GRAMMYs, while its American streams count toward the United States in IFPI's figures.\n\nNone of the three reads the genre label a distributor attaches to a release, and a label that says Latin settles nothing for any of them. Two of them turn on the language of the lyrics, which a catalog can record as a field of its own, per recording, instead of leaving it to a genre tag. Stored that way, the same recording can be counted correctly by whichever definition happens to be asking.\n\nReferences\n\nThe Latin Recording Academy. \"Category Definitions,\" 27th Annual Latin GRAMMY Awards. Accessed November 2026. latingrammy.com\n\nBillboard. \"New Way to the Top of the Latin Charts.\" 2012. billboard.com\n\nIFPI. \"Global Music Report 2026: Global recorded music revenues grow 6.4% as record companies drive innovation.\" March 18, 2026. ifpi.org",
+    "note_uid": "801b7ad4-e680-4c45-b248-b1b13709093a",
+    "parent": null,
+    "published_at": "2026-12-19T17:07:44Z",
+    "title": "Latin means three different things",
+    "version": 1
+  },
+  "content_hash": "23be4cb547342e407cff492d1086802628bff71e8e04bac1e4f2fed08aced8e1",
+  "signature": "VWXUuCrGRF5AXvp/mr5QJWD01WXp7VutoNfbuPHuQmCBs4vlVcfC5TsHReHVmW75kg5ZZdq9bzfOHdNHQG/HDQ==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org"
+    ]
+  }
+}
