@@ -44,7 +44,7 @@ describe("node verify.mjs --from-page", () => {
   }, "--from-page", "https://example.com/notes/a-note/?from=mail", UID);
 
   it("reads the page's .json twin when the page lost only whitespace", async () => {
-    expect(await run(content, twin)).toMatchObject({ status: 0, output: expect.stringContaining("public json-twin+served-page reproduces the signed content") });
+    expect(await run(content, twin)).toMatchObject({ status: 0, output: expect.stringMatching(/^Note a0f8393c-\S+ v1 [\s\S]*public json-twin\+served-page reproduces the signed content/) });
   });
 
   it("reports drift when a word of the page differs", async () => {
