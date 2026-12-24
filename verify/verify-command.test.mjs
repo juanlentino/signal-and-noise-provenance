@@ -52,7 +52,7 @@ describe("node verify.mjs --from-page", () => {
   });
 
   it("reports drift when the twin does not reproduce the record", async () => {
-    expect(await run(content, { content_html: `${twin.content_html}<p>More.</p>` })).toMatchObject({ status: 1, output: expect.stringContaining("DRIFT") });
+    expect(await run(`${content} More.`, { content_html: `${twin.content_html}<p>More.</p>` })).toMatchObject({ status: 1, output: expect.stringContaining("DRIFT (content=false, hash=false, pageText=true)") });
   });
 
   it("stops when the twin carries no content_html", async () => {

@@ -126,12 +126,13 @@ describe("verifyPageRecord", () => {
     expect(result.pageTextOk).toBe(false);
   });
 
-  it("rejects the twin fallback when the twin does not reproduce the record", async () => {
+  it("rejects the twin fallback when the twin does not reproduce the record's hash", async () => {
     const pageHtml = '<div class="entry-content wp-block-post-content"><p>One.</p><p>Two &amp; three.</p></div>';
-    const restRendered = "<p>One.</p><p>Two &amp; four.</p>";
+    const restRendered = "<p>One.</p><p>Two &amp; three.</p>";
     const driftedRecord = { ...pageRecord, content_hash: "00".repeat(32) };
     const result = await verifyPageRecord({ record: driftedRecord, pageHtml, restRendered });
     expect(result.ok).toBe(false);
+    expect(result.contentOk).toBe(true);
     expect(result.hashOk).toBe(false);
   });
 
