@@ -275,3 +275,15 @@ const defaultSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 /** Convenience wrappers — the two shapes every caller in this repo needs. */
 export const fetchSiteJson = async (url, options = {}) => (await fetchSite(url, { ...options, expect: "json" })).body;
 export const fetchSiteHtml = async (url, options = {}) => (await fetchSite(url, { ...options, expect: "html" })).body;
+
+/**
+ * Every row of a WordPress list. Core answers at most 100 rows a request and
+ * names the number of parts in X-WP-TotalPages. `url` already carries a query.
+ */
+export async function fetchSiteList(url, options = {}) {
+  const { response, body } = await fetchSite(url, { ...options, expect: "json" });
+  const rows = [...body];
+  const parts = Number(response.headers.get("x-wp-totalpages"));
+  for (let part = 2; part <= parts; part++) rows.push(...await fetchSiteJson(`${url}&page=${part}`, options));
+  return rows;
+}

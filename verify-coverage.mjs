@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { fetchSiteJson, installEvidenceReport } from "./fetch-site.mjs";
+import { fetchSiteList, installEvidenceReport } from "./fetch-site.mjs";
 import { recordVersions } from "./ledger-records.mjs";
 import { missingRecordVerdict, pendingVerdict, DEFAULT_GRACE_HOURS } from "./anchor-grace.mjs";
 import { otsMatches, describeMismatch, sweptAhead } from "./index-parity.mjs";
@@ -219,7 +219,7 @@ if (!process.argv.includes("--offline")) {
   // Same unguarded shape that broke build-index.mjs on 2026-08-02 (an `ok`
   // status is not a valid payload); routed through fetchSite before it could
   // fire here too and be misread as coverage drift.
-  const live = await fetchSiteJson("https://juanlentino.com/wp-json/wp/v2/posts?per_page=100&_fields=slug,date_gmt");
+  const live = await fetchSiteList("https://juanlentino.com/wp-json/wp/v2/posts?per_page=100&_fields=slug,date_gmt");
   // A Note published minutes ago may not have its record yet (build-index
   // skips it the same way). Past the short grace it is a gap like any other.
   const awaiting = [];
