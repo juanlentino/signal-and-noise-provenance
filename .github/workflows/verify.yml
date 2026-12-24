@@ -124,7 +124,7 @@ jobs:
           git commit -m "index: rebuild after record commit [skip ci]"
           git pull --rebase origin main
           git push "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" HEAD:main
-      - run: npm test
+      - run: npm test -- --reporter=default --reporter=github-actions --reporter=json --outputFile.json=.vitest.json
       - run: npm run verify:records
       - run: npm run verify:rights-signals
       - run: npm run verify:rights-evidence
@@ -168,14 +168,13 @@ jobs:
           else
             npm run verify:pages
           fi
-      # `npm test` reports "N passed | 12 skipped". Those 12 are the live-PHP
-      # cross-checks, which need the plugin source and are absent here BY
-      # DESIGN. Assert that is the ONLY reason anything skipped: without this,
-      # a broken guard could silently skip real tests and the run would still
-      # read as green.
+      # The tests `npm test` reports as skipped are the live-PHP cross-checks,
+      # which need the plugin source and are absent here BY DESIGN. Assert from
+      # its JSON report that this is the ONLY reason anything skipped: without
+      # this, a broken guard could silently skip real tests and the run would
+      # still read as green.
       - name: Assert the only skipped tests are the PHP-oracle cross-checks
         run: |
-          npx vitest run --reporter=json --outputFile=.vitest.json >/dev/null 2>&1 || true
           node -e '
             const r = require("./.vitest.json");
             const skipped = r.testResults.flatMap(f => f.assertionResults)
