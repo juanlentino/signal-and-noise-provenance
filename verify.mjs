@@ -8,7 +8,7 @@
 //
 // Everything but the final block-header lookup is offline.
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { canonicalize } from "./normalize/canonical-json.mjs";
@@ -148,7 +148,10 @@ async function main() {
   }
   const here     = dirname(fileURLToPath(import.meta.url));
   const isGenesis = uid === "genesis";
-  const dir      = isGenesis ? join(here, "genesis") : join(here, "notes", uid);
+  // A note's record lies under notes/, a signed page's under pages/. The one
+  // record filed in both (misfiled-records.json) has the same bytes in each.
+  const kind     = ["notes", "pages"].find((name) => existsSync(join(here, name, uid, `v${version}.json`))) ?? "notes";
+  const dir      = isGenesis ? join(here, "genesis") : join(here, kind, uid);
   const recordPath = isGenesis ? join(dir, "2026-07-09-root.json") : join(dir, `v${version}.json`);
   const otsPath = isGenesis ? join(dir, "2026-07-09-root.ots") : join(dir, `v${version}.ots`);
   const record   = JSON.parse(readFileSync(recordPath, "utf8"));
@@ -159,7 +162,7 @@ async function main() {
   const { hashOk, sigOk, otsHashOk, recomputed, btc } = await verifyRecord({ record, pubB64, otsBytes });
   const bc = await confirmBitcoin(btc, esploraMerkleRoot);
 
-  console.log(isGenesis ? `Genesis ${record.payload.date} — ${record.payload.count} notes` : `Note ${uid} v${version} — ${JSON.stringify(record.payload.title)}`);
+  console.log(isGenesis ? `Genesis ${record.payload.date} — ${record.payload.count} notes` : `${kind === "pages" ? "Page" : "Note"} ${uid} v${version} — ${JSON.stringify(record.payload.title)}`);
   if (!isGenesis) console.log(`  published_at:  ${record.payload.published_at}`);
   console.log(`  key:           ${record.pubkey_id}`);
   console.log(`  1) ${isGenesis ? "merkle root " : "content hash"}  ${hashOk ? (isGenesis ? "✓ payload root equals anchored content_hash" : "✓ matches (canonical reproduced independently)") : "✗ MISMATCH → " + recomputed}`);

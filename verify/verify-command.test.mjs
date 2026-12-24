@@ -59,3 +59,10 @@ describe("node verify.mjs --from-page", () => {
     expect(await run(content, { message: "none" })).toMatchObject({ status: 2, output: expect.stringContaining("carries no content_html") });
   });
 });
+
+describe("node verify.mjs <uid>", () => {
+  it("verifies a signed page, whose record lies under pages/", async () => {
+    const uid = "01cea10c-9ad3-4f8b-9d74-d0e7e90dbd1d";
+    expect(verify(await explorer(`pages/${uid}/v1`), uid)).toMatchObject({ status: 0, output: expect.stringMatching(/^Page 01cea10c-\S+ v1 [\s\S]*\nVERIFIED/) });
+  });
+});
