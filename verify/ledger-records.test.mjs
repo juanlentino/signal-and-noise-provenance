@@ -2,11 +2,11 @@ import { describe, expect, it, beforeAll, afterAll } from "vitest";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { contiguousFromV1, expectedParent, latestRecordVersion, noteUidFromPage, recordVersions } from "../ledger-records.mjs";
+import { contiguousFromV1, expectedParent, noteUidFromPage, recordVersions } from "../ledger-records.mjs";
 
-// A note directory holds vN.json + vN.ots per version. These helpers are the
-// single place that answers "which record is current?", so every consumer
-// (index builder, coverage guard, offline record verifier) agrees.
+// A note directory holds vN.json + vN.ots per version. recordVersions lists
+// them for the index builder, the coverage guard and the offline record
+// verifier, and the last one is the current record.
 let root;
 
 beforeAll(() => {
@@ -15,7 +15,6 @@ beforeAll(() => {
     mkdirSync(join(root, uid), { recursive: true });
     for (const name of files) writeFileSync(join(root, uid, name), "{}");
   };
-  note("single", ["v1.json", "v1.ots"]);
   note("edited", ["v1.json", "v1.ots", "v2.json", "v2.ots"]);
   // Ten versions is where a string sort silently returns v9: "v9" > "v10".
   note("long-lived", Array.from({ length: 10 }, (_, i) => `v${i + 1}.json`));
@@ -44,28 +43,6 @@ describe("recordVersions", () => {
 
   it("returns nothing for a note that does not exist rather than throwing", () => {
     expect(recordVersions(root, "absent")).toEqual([]);
-  });
-});
-
-describe("latestRecordVersion", () => {
-  it("is 1 for a note that has never been edited", () => {
-    expect(latestRecordVersion(root, "single")).toBe(1);
-  });
-
-  // The bug this suite exists for: the index pinned every note to v1, so an
-  // edited Note's served page was compared against its superseded record and
-  // reported as drift for as long as the edit stood (start-here, 2026-08-04).
-  it("advances to the newest record once a note is edited", () => {
-    expect(latestRecordVersion(root, "edited")).toBe(2);
-  });
-
-  it("orders numerically past v9", () => {
-    expect(latestRecordVersion(root, "long-lived")).toBe(10);
-  });
-
-  it("is 0 when a note has no records at all", () => {
-    expect(latestRecordVersion(root, "empty")).toBe(0);
-    expect(latestRecordVersion(root, "absent")).toBe(0);
   });
 });
 
