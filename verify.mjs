@@ -74,8 +74,8 @@ async function pageHash(record, content) {
  *
  * The served page is authoritative whenever it preserves the exact normalized
  * content. If an HTML optimizer has erased source-only whitespace inside an
- * inline SVG, `restRendered` may supply the same post's public REST rendering:
- * it must reproduce the record exactly, while the served page must remain
+ * inline SVG, `restRendered` may supply the rendered body from the page's .json
+ * twin: it must reproduce the record exactly, while the served page must remain
  * text-equivalent after whitespace collapse. Any non-whitespace drift fails.
  */
 export async function verifyPageRecord({ record, pageHtml, restRendered = null }) {
@@ -105,24 +105,18 @@ export async function verifyPageRecord({ record, pageHtml, restRendered = null }
     pageTextOk,
     restContentOk,
     recomputed,
-    source: "public-rest+served-page",
+    source: "json-twin+served-page",
   };
 }
 
-/** Fetch one post's public WordPress REST rendering from the served page URL. */
-export async function fetchRestRendered(pageUrl) {
+/** The rendered body from the page's own .json twin: the page address without its last slash, plus ".json". */
+async function fetchTwinRendered(pageUrl) {
   const url = new URL(pageUrl);
-  const parts = url.pathname.split("/").filter(Boolean);
-  const slug = parts.at(-1);
-  if (!slug) throw new Error("cannot derive a post slug from the page URL");
-  const endpoint = new URL("/wp-json/wp/v2/posts", url.origin);
-  endpoint.searchParams.set("slug", slug);
-  endpoint.searchParams.set("_fields", "content");
-  const posts = await fetchSiteJson(endpoint);
-  if (!Array.isArray(posts) || posts.length !== 1 || typeof posts[0]?.content?.rendered !== "string") {
-    throw new Error(`public REST did not return exactly one rendered post for ${slug}`);
-  }
-  return posts[0].content.rendered;
+  url.pathname = `${url.pathname.replace(/\/+$/, "")}.json`;
+  url.search = url.hash = "";
+  const twin = await fetchSiteJson(url);
+  if (typeof twin?.content_html !== "string") throw new Error(`${url} carries no content_html`);
+  return twin.content_html;
 }
 
 /**
@@ -176,7 +170,7 @@ async function main() {
   if (pageUrl) {
     const pageHtml = await fetchSiteHtml(pageUrl);
     page = await verifyPageRecord({ record, pageHtml });
-    if (!page.ok) page = await verifyPageRecord({ record, pageHtml, restRendered: await fetchRestRendered(pageUrl) });
+    if (!page.ok) page = await verifyPageRecord({ record, pageHtml, restRendered: await fetchTwinRendered(pageUrl) });
     console.log(`  5) served page   ${page.ok ? `✓ public ${page.source} reproduces the signed content and hash` : `✗ DRIFT (content=${page.contentOk}, hash=${page.hashOk}, pageText=${page.pageTextOk})`}`);
   }
   const ok = hashOk && sigOk && otsHashOk && bc.ok && page.ok;

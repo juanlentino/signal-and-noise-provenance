@@ -26,8 +26,8 @@ export function extractPostContent(pageHtml) {
 }
 
 /**
- * Recover source-like block boundaries from the public REST `content.rendered`
- * field. This is used only as an exact-byte fallback when an HTML optimizer
+ * Recover source-like block boundaries from the rendered body in a page's .json
+ * twin. This is used only as an exact-byte fallback when an HTML optimizer
  * has erased whitespace inside an inline SVG on the served page.
  */
 export function extractRestRenderedContent(renderedHtml) {

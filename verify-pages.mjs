@@ -120,7 +120,7 @@ for (const entry of index.entries) {
     }
     throw new Error(`served-page drift for ${entry.slug} (${detail}) — the origin does not reproduce the signed record either; this is content drift, not a cache`);
   }
-  if (result.source === "public-rest+served-page") restFallbacks += 1;
+  if (result.source === "json-twin+served-page") restFallbacks += 1;
   checked += 1;
 }
 // A tolerated staleness must never read as "all clean" in the summary line —
