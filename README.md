@@ -5,11 +5,13 @@
 Public, append-only provenance ledger for Signal & Noise Tools Notes. The
 `sn-provenance` Cloudflare Worker commits the records it signs, such as one for
 each published or edited Note, with their proofs and `pending.json` (commits
-titled `provenance:`, under the owner's name). The verification workflow commits
-the rebuilt `index.json` (`index: rebuild`). A few commits from July and August
-2026 carry these titles but were made outside both. Everything else, such as
-code, documents, dependency updates and the author's countersignature batches,
-is committed outside the Worker.
+titled `provenance:`, under the owner's name). The author's countersignature
+batches and the record of the author's key are first added outside the Worker,
+which then commits their proofs and their confirmed status. The verification
+workflow commits the rebuilt `index.json` (`index: rebuild`). A few commits from
+July and August 2026 carry these titles but were made outside both. Everything
+else, such as code, documents and dependency updates, is committed outside the
+Worker.
 
 Verify any Note or signed Page yourself with **one command**,
 `node verify.mjs <note_uid>`, which recomputes the content hash, checks the
@@ -124,7 +126,7 @@ note's DOI for the note, the ledger's for the chain it sits in.
   `rights-evidence`, `retraction`, `countersignature` or `key-fingerprint`.
   `queued_at` is an ISO-8601 timestamp; entries written before it was introduced
   carry none and are age-unknown rather than fresh.
-- `verify.mjs` + `verify/` — the one-command trustless verifier
+- `verify.mjs` + `verify/` — the one-command verifier
   (`node verify.mjs <note_uid>`, or `npm run verify -- <note_uid>`): recompute
   the canonical hash via `normalize/canonical-json.mjs`, verify the Ed25519
   signature, and confirm the OTS proof's merkle root against the real block

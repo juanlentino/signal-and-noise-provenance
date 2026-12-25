@@ -367,9 +367,10 @@ withdrawn.
 node verify-countersignatures.mjs
 ```
 
-The Worker signs every note and page when it is published. The author also
-holds a key of their own, an Ed25519 SSH key listed in `keys/key-history.json`
-with role `author`, and uses it to countersign records in batches. A batch is
+The Worker signs every Note when it is published, and each Page the author has
+chosen to sign. The author also holds a key of their own, an Ed25519 SSH key
+listed in `keys/key-history.json` with role `author`, and uses it to countersign
+records in batches. A batch is
 `countersignatures/<date>-<n>.json`: a payload listing records by path and
 content hash under a fixed statement, the SSH signature over that payload in
 this ledger's namespace (`sn-provenance@juanlentino.com`, so it cannot be
