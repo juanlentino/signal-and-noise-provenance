@@ -38,7 +38,7 @@ from Blockstream. It exits nonzero on any failure. `verify-records.mjs` applies
 the offline hash, signature, OTS-digest, and confirmed-block-height checks to
 every indexed standalone record in one command. `verify-pages.mjs` runs the same
 served-page proof as `--from-page` across every indexed Note in one pass and
-reports how many needed the public-REST whitespace fallback.
+reports how many needed the `.json` twin because the page had lost whitespace.
 
 ## What the signature attests — and what it does not
 
@@ -106,10 +106,10 @@ replaces only the payload's content, canonicalizes, and requires both the
 content string and SHA-256 to match.
 
 Some page-cache optimizers erase source-only blank lines inside inline SVGs.
-Only when direct page recovery misses does the verifier consult the same post's
-public WordPress REST `content.rendered`: the REST rendering must reproduce the
-record exactly, and the served page must be text-equivalent after whitespace
-collapse. This permits only provably whitespace-only optimizer loss. A changed,
+Only when direct page recovery misses does the verifier consult the page's own
+`.json` twin (the page address without its last slash, plus `.json`; field
+`content_html`): the twin must reproduce the record exactly, and the served page
+must be text-equivalent after whitespace collapse. This permits only provably whitespace-only optimizer loss. A changed,
 inserted, deleted, or reordered non-whitespace character on either public
 surface fails.
 

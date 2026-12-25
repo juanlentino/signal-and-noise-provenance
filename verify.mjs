@@ -8,7 +8,7 @@
 //
 // Everything but the final block-header lookup is offline.
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { canonicalize } from "./normalize/canonical-json.mjs";
@@ -74,8 +74,8 @@ async function pageHash(record, content) {
  *
  * The served page is authoritative whenever it preserves the exact normalized
  * content. If an HTML optimizer has erased source-only whitespace inside an
- * inline SVG, `restRendered` may supply the same post's public REST rendering:
- * it must reproduce the record exactly, while the served page must remain
+ * inline SVG, `restRendered` may supply the rendered body from the page's .json
+ * twin: it must reproduce the record exactly, while the served page must remain
  * text-equivalent after whitespace collapse. Any non-whitespace drift fails.
  */
 export async function verifyPageRecord({ record, pageHtml, restRendered = null }) {
@@ -105,24 +105,18 @@ export async function verifyPageRecord({ record, pageHtml, restRendered = null }
     pageTextOk,
     restContentOk,
     recomputed,
-    source: "public-rest+served-page",
+    source: "json-twin+served-page",
   };
 }
 
-/** Fetch one post's public WordPress REST rendering from the served page URL. */
-export async function fetchRestRendered(pageUrl) {
+/** The rendered body from the page's own .json twin: the page address without its last slash, plus ".json". */
+async function fetchTwinRendered(pageUrl) {
   const url = new URL(pageUrl);
-  const parts = url.pathname.split("/").filter(Boolean);
-  const slug = parts.at(-1);
-  if (!slug) throw new Error("cannot derive a post slug from the page URL");
-  const endpoint = new URL("/wp-json/wp/v2/posts", url.origin);
-  endpoint.searchParams.set("slug", slug);
-  endpoint.searchParams.set("_fields", "content");
-  const posts = await fetchSiteJson(endpoint);
-  if (!Array.isArray(posts) || posts.length !== 1 || typeof posts[0]?.content?.rendered !== "string") {
-    throw new Error(`public REST did not return exactly one rendered post for ${slug}`);
-  }
-  return posts[0].content.rendered;
+  url.pathname = `${url.pathname.replace(/\/+$/, "")}.json`;
+  url.search = url.hash = "";
+  const twin = await fetchSiteJson(url);
+  if (typeof twin?.content_html !== "string") throw new Error(`${url} carries no content_html`);
+  return twin.content_html;
 }
 
 /**
@@ -154,7 +148,10 @@ async function main() {
   }
   const here     = dirname(fileURLToPath(import.meta.url));
   const isGenesis = uid === "genesis";
-  const dir      = isGenesis ? join(here, "genesis") : join(here, "notes", uid);
+  // A note's record lies under notes/, a signed page's under pages/. The one
+  // record filed in both (misfiled-records.json) has the same bytes in each.
+  const kind     = ["notes", "pages"].find((name) => existsSync(join(here, name, uid, `v${version}.json`))) ?? "notes";
+  const dir      = isGenesis ? join(here, "genesis") : join(here, kind, uid);
   const recordPath = isGenesis ? join(dir, "2026-07-09-root.json") : join(dir, `v${version}.json`);
   const otsPath = isGenesis ? join(dir, "2026-07-09-root.ots") : join(dir, `v${version}.ots`);
   const record   = JSON.parse(readFileSync(recordPath, "utf8"));
@@ -165,7 +162,7 @@ async function main() {
   const { hashOk, sigOk, otsHashOk, recomputed, btc } = await verifyRecord({ record, pubB64, otsBytes });
   const bc = await confirmBitcoin(btc, esploraMerkleRoot);
 
-  console.log(isGenesis ? `Genesis ${record.payload.date} — ${record.payload.count} notes` : `Note ${uid} v${version} — ${JSON.stringify(record.payload.title)}`);
+  console.log(isGenesis ? `Genesis ${record.payload.date} — ${record.payload.count} notes` : `${kind === "pages" ? "Page" : "Note"} ${uid} v${version} — ${JSON.stringify(record.payload.title)}`);
   if (!isGenesis) console.log(`  published_at:  ${record.payload.published_at}`);
   console.log(`  key:           ${record.pubkey_id}`);
   console.log(`  1) ${isGenesis ? "merkle root " : "content hash"}  ${hashOk ? (isGenesis ? "✓ payload root equals anchored content_hash" : "✓ matches (canonical reproduced independently)") : "✗ MISMATCH → " + recomputed}`);
@@ -176,7 +173,7 @@ async function main() {
   if (pageUrl) {
     const pageHtml = await fetchSiteHtml(pageUrl);
     page = await verifyPageRecord({ record, pageHtml });
-    if (!page.ok) page = await verifyPageRecord({ record, pageHtml, restRendered: await fetchRestRendered(pageUrl) });
+    if (!page.ok) page = await verifyPageRecord({ record, pageHtml, restRendered: await fetchTwinRendered(pageUrl) });
     console.log(`  5) served page   ${page.ok ? `✓ public ${page.source} reproduces the signed content and hash` : `✗ DRIFT (content=${page.contentOk}, hash=${page.hashOk}, pageText=${page.pageTextOk})`}`);
   }
   const ok = hashOk && sigOk && otsHashOk && bc.ok && page.ok;

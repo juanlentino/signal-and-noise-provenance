@@ -47,10 +47,10 @@ const sha256Hex = async (bytes) => toHex(new Uint8Array(await crypto.subtle.dige
 // surfaces" and stays green. Verified by deleting one — it did exactly that.
 // A floor is the only thing that can notice, so it is pinned here, to the
 // writer's own list (sn-provenance-worker, src/rights-signals.mjs
-// RIGHTS_SIGNALS). Additive by design: a FIFTH surface is picked up and fully
-// verified by the loop below without appearing here, but none of these four may
+// RIGHTS_SIGNALS). Additive by design: a new surface is picked up and fully
+// verified by the loop below without appearing here, but none of these may
 // vanish silently.
-const REQUIRED_SURFACES = ["license-xml", "robots-txt", "tdm-policy", "tdmrep-json"];
+const REQUIRED_SURFACES = ["license-xml", "robots-txt", "tdm-policy", "tdmrep-json", "webmcp-bridge"];
 // Records keep the URL that was captured, and a surface may legitimately move
 // (a path change makes old records carry the old path), so the PATH is not
 // pinned — only the host, which catches a record attesting to somewhere else

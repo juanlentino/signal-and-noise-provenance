@@ -7,7 +7,7 @@
 //
 // These tests are offline — `fetch` and the retry sleep are injected.
 import { describe, it, expect } from "vitest";
-import { fetchSite, SiteFetchError } from "../fetch-site.mjs";
+import { fetchSite, fetchSiteList, SiteFetchError } from "../fetch-site.mjs";
 
 const CHALLENGE_HTML = `<!DOCTYPE html>\n<html><head><title>Just a moment...</title></head>\n<body>checking your browser</body></html>`;
 
@@ -206,5 +206,25 @@ describe("fetchSite — bounded retry", () => {
     expect(body).toBeNull();
     expect(response.status).toBe(404);
     expect(fetchImpl.calls).toHaveLength(1);
+  });
+});
+
+describe("fetchSiteList", () => {
+  const LIST = "https://juanlentino.com/wp-json/wp/v2/posts?per_page=100&_fields=slug";
+  const part = (slug, headers) => reply(200, "application/json", JSON.stringify([{ slug }]), headers);
+
+  it("reads every part the X-WP-TotalPages header names, the first at the given address", async () => {
+    const pages = { "x-wp-totalpages": "3" };
+    const fetchImpl = scripted(part("newest", pages), part("older", pages), part("oldest", pages));
+    expect(await fetchSiteList(LIST, { fetchImpl, sleep: noSleep })).toEqual([{ slug: "newest" }, { slug: "older" }, { slug: "oldest" }]);
+    expect(fetchImpl.calls.map(({ url }) => url)).toEqual([LIST, `${LIST}&page=2`, `${LIST}&page=3`]);
+  });
+
+  it("asks once when the header names one part or is absent", async () => {
+    for (const headers of [{ "x-wp-totalpages": "1" }, {}]) {
+      const fetchImpl = scripted(part("only", headers));
+      expect(await fetchSiteList(LIST, { fetchImpl, sleep: noSleep })).toEqual([{ slug: "only" }]);
+      expect(fetchImpl.calls).toHaveLength(1);
+    }
   });
 });

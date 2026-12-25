@@ -2,7 +2,7 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { fetchSite, fetchSiteJson, installEvidenceReport } from "../fetch-site.mjs";
+import { fetchSite, fetchSiteList, installEvidenceReport } from "../fetch-site.mjs";
 import { noteUidFromPage, recordVersions } from "../ledger-records.mjs";
 import { missingRecordVerdict } from "../anchor-grace.mjs";
 installEvidenceReport("build-index");
@@ -17,7 +17,7 @@ const genesis = new Map(genesisRecord.payload.notes.map((note) => [note.note_uid
 // whole point of the reverse-coverage guard. It goes through fetchSite so an
 // intercepted edge response fails as a named diagnosis rather than as a
 // SyntaxError from JSON.parse (2026-08-02).
-const posts = await fetchSiteJson("https://juanlentino.com/wp-json/wp/v2/posts?per_page=100&_fields=slug,link,title,date_gmt");
+const posts = await fetchSiteList("https://juanlentino.com/wp-json/wp/v2/posts?per_page=100&_fields=slug,link,title,date_gmt");
 const entries = [];
 
 for (const post of posts) {
@@ -106,7 +106,7 @@ const pageEntries = [];
 let pagesConsidered = 0;
 let pagesUnsigned = 0;
 
-const sitePages = await fetchSiteJson("https://juanlentino.com/wp-json/wp/v2/pages?per_page=100&_fields=slug,link,title");
+const sitePages = await fetchSiteList("https://juanlentino.com/wp-json/wp/v2/pages?per_page=100&_fields=slug,link,title");
 for (const p of sitePages) {
   pagesConsidered++;
   const { body: html } = await fetchSite(p.link, { expect: "html" });

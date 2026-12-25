@@ -8,8 +8,8 @@
 // Note had ever been edited. The first edit (start-here, 2026-08-04) pinned the
 // index to the superseded record, so verify:pages compared the live page
 // against v1 and reported permanent "served-page drift" — the ledger accusing
-// the site of tampering when it was the index that was stale. Both readings
-// live here now so they cannot drift apart again.
+// the site of tampering when it was the index that was stale. The versions are
+// listed here now, and the last one is the current record.
 
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -36,17 +36,6 @@ export function recordVersions(notesRoot, uid) {
     .filter((version) => version !== undefined)
     .map(Number)
     .sort((a, b) => a - b);
-}
-
-/**
- * The Note's current record version — the one its served page must reproduce.
- *
- * @param {string} notesRoot Directory holding one subdirectory per note UID.
- * @param {string} uid       The note UID.
- * @returns {number} Highest committed version, or 0 when there are none.
- */
-export function latestRecordVersion(notesRoot, uid) {
-  return recordVersions(notesRoot, uid).at(-1) ?? 0;
 }
 
 /**

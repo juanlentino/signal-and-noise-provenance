@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-24: `verify.mjs` verifies signed pages, and the index reads the whole list
+
+- `verify.mjs --from-page` reads the page's `.json` twin when a served page lost only whitespace, the source `verify-pages.mjs` already uses. `VERIFY.md` names that source.
+- `node verify.mjs <id>` verifies signed pages as well as notes.
+- The index builder and the coverage check read every part of the site's list of notes, so the index stays complete past 100 notes.
+- The rights-signal check requires the `webmcp-bridge` surface, like the other four.
+- A verification run runs the test suite once; the check of the skipped tests reads that run's report.
+- Removed `scripts/build-genesis-derivations.mjs`, the one-time builder of `genesis/2026-07-09-leaves.json`; `verify-genesis.mjs` still rebuilds all 21 leaves and the root from that file.
+- Removed the unused helper `latestRecordVersion`.
+
 ## 2026-10-22: the index reads a Note's uid from its ledger link, and the anchor window is 72h
 
 From 2026-10-19 every scheduled and `main` run failed with `unanchored public
