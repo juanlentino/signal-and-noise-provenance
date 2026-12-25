@@ -4,10 +4,12 @@
 
 Public, append-only provenance ledger for Signal & Noise Tools Notes. The
 `sn-provenance` Cloudflare Worker commits the records it signs, such as one for
-each published or edited Note (commits titled `provenance:`). The verification
-workflow commits the rebuilt `index.json` (`index: rebuild`). Everything else,
-such as code, documents, dependency updates and the author's countersignature
-batches, is committed outside the Worker.
+each published or edited Note, with their proofs and `pending.json` (commits
+titled `provenance:`, under the owner's name). The verification workflow commits
+the rebuilt `index.json` (`index: rebuild`). A few commits from July and August
+2026 carry these titles but were made outside both. Everything else, such as
+code, documents, dependency updates and the author's countersignature batches,
+is committed outside the Worker.
 
 Verify any Note or signed Page yourself with **one command**,
 `node verify.mjs <note_uid>`, which recomputes the content hash, checks the
@@ -17,8 +19,8 @@ It checks version 1 unless you add a version number after the id. An edited Note
 has several versions, and `index.json` names the newest. `VERIFY.md` describes
 the checks and what you still trust when you run them.
 
-Verify the bytes served by the public site, not merely the committed payload.
-The page carries the newest version, so name that one:
+Verify the text the public site serves in the body of the Note, not merely the
+committed payload. The page carries the newest version, so name that one:
 
 ```bash
 node verify.mjs --from-page https://juanlentino.com/notes/<slug>/ <note_uid> <version>

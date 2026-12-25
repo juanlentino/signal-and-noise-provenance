@@ -178,10 +178,14 @@ record their effective boundary without invalidating signatures made before it.
 
 `node verify-coverage.mjs` enumerates the public WordPress note collection and
 requires every live slug to have one unique `index.json` row with a genesis or
-per-note Bitcoin anchor. Two waits pass and are named in the output: an anchor
-still pending within 72 hours of the Note's publication, and a Note published
-less than 2 hours ago that has no row yet. After that, an unconfirmed anchor
-fails, and a live slug missing from `index.json` fails as a gap. The success
+per-note Bitcoin anchor. For an edited Note that can be the genesis anchor or an
+earlier version's, which the row names in `anchored_version`; the newest
+version's own proof may still be pending, and the row says so in
+`standalone_ots_status`. Two waits for a first anchor pass and are named in the
+output: an anchor still pending within 72 hours of the Note's publication, and a
+Note published less than 2 hours ago that has no row yet. After that, a Note
+with no confirmed anchor fails, and a live slug missing from `index.json` fails
+as a gap. The success
 line is `N/N anchored, 0 gaps`, where the second `N` is the number of Notes the
 live site currently publishes and the first leaves out Notes that have no row
 yet. Use `--offline` to validate only
