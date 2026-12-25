@@ -9,9 +9,8 @@ titled `provenance:`, under the owner's name). The author's countersignature
 batches and the record of the author's key are first added outside the Worker,
 which then commits their proofs and their confirmed status. The verification
 workflow commits the rebuilt `index.json` (`index: rebuild`). A few commits from
-July and August 2026 carry these titles but were made outside both. Everything
-else, such as code, documents and dependency updates, is committed outside the
-Worker.
+July and August 2026 carry these titles but were made outside both. Code,
+documents and dependency updates are committed outside the Worker.
 
 Verify any Note or signed Page yourself with **one command**,
 `node verify.mjs <note_uid>`, which recomputes the content hash, checks the

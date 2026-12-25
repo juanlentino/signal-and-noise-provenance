@@ -197,7 +197,7 @@ pending with no block (the next live run rebuilds the index). Any other
 disagreement between a row and its record still fails.
 
 It also requires each indexed row to name the newest version on disk and checks
-the row against that record (`notes/<uid>/v<version>.json`), so a
+the row against that record (for a Note, `notes/<uid>/v<version>.json`), so a
 `content_hash` or OTS mirror (`standalone_ots_status` /
 `standalone_bitcoin_block`) that has fallen behind the record fails the run.
 This matters because a sweep that confirms a proof rewrites the record only. The
