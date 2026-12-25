@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25: `README.md` and `VERIFY.md` describe the ledger as it is today
+
+- `README.md` and `VERIFY.md` say who commits what, which version `verify.mjs` checks, which checks read the site, what the coverage check waits for, and list the pages, the retractions, the declared exceptions and the fifth rights signal.
+
 ## 2026-12-24: `verify.mjs` verifies signed pages, and the index reads the whole list
 
 - `verify.mjs --from-page` reads the page's `.json` twin when a served page lost only whitespace, the source `verify-pages.mjs` already uses. `VERIFY.md` names that source.

@@ -2,29 +2,35 @@
 
 [![DOI](https://zenodo.org/badge/1295367953.svg)](https://doi.org/10.5281/zenodo.22821768)
 
-Public, append-only provenance ledger for Signal & Noise Tools Notes. Every
-commit is written by the `sn-provenance` Cloudflare Worker in response to a
-Note being published or edited — no human commits here directly.
+Public, append-only provenance ledger for Signal & Noise Tools Notes. The
+`sn-provenance` Cloudflare Worker commits the records it signs, such as one for
+each published or edited Note (commits titled `provenance:`). The verification
+workflow commits the rebuilt `index.json` (`index: rebuild`). Everything else,
+such as code, documents, dependency updates and the author's countersignature
+batches, is committed outside the Worker.
 
-Verify any record yourself with **one command** —
-`node verify.mjs <note_uid>` — which recomputes the content hash, checks the
+Verify any Note or signed Page yourself with **one command**,
+`node verify.mjs <note_uid>`, which recomputes the content hash, checks the
 Ed25519 signature under the published key, and confirms the OpenTimestamps proof
 against the **real Bitcoin block** on a public explorer (no OTS client needed).
-For the manual, do-it-by-hand steps see `VERIFY.md`. Either way, no trust in this
-repo's owner is required.
+It checks version 1 unless you add a version number after the id. An edited Note
+has several versions, and `index.json` names the newest. `VERIFY.md` describes
+the checks and what you still trust when you run them.
 
-Verify the bytes served by the public site—not merely the committed payload:
+Verify the bytes served by the public site, not merely the committed payload.
+The page carries the newest version, so name that one:
 
 ```bash
-node verify.mjs --from-page https://juanlentino.com/notes/<slug>/ <note_uid>
+node verify.mjs --from-page https://juanlentino.com/notes/<slug>/ <note_uid> <version>
 ```
 
 The root `index.json` is the machine-checkable coverage manifest. The GitHub
 Action verifies the offline suites and reconstructs genesis on every push and
-pull request. On a push to `main`, the daily schedule and a manual dispatch it
-also rebuilds the index from the site, reconciles the live WordPress note list,
-checks the key mirror and checks every served page for drift. Branch and pull
-request runs make no request to the site.
+pull request, except commits marked `[skip ci]`. On a push to `main`, the daily
+schedule and a manual dispatch it also rebuilds the index from the site,
+reconciles the live WordPress note list, checks the key mirror and checks every
+indexed Note's served page for drift. Branch and pull request runs make no
+request to the site.
 
 ## Citing the ledger
 
@@ -50,6 +56,8 @@ note's DOI for the note, the ledger's for the chain it sits in.
 - `notes/<note_uid>/v<version>.ots` — the matching OpenTimestamps proof over
   `content_hash`, upgraded from `pending` to Bitcoin-`confirmed` by the
   Worker's hourly sweep.
+- `pages/<note_uid>/v<version>.{json,ots}`: the same record and proof for a
+  signed Page. Signing a Page is opt-in.
 - `genesis/` — baseline records for Notes that existed before the
   provenance system went live (backlog import; set via WordPress's
   `_sn_prov_genesis_parent` meta).
@@ -58,9 +66,10 @@ note's DOI for the note, the ledger's for the chain it sits in.
   audit-path inputs; `verify-genesis.mjs` proves them offline.
 - `rights-signals/<slug>/v<version>.{raw,json,ots}` — the same anchoring applied
   to the site's rights signals: the machine-readable `/robots.txt`,
-  `/license.xml`, and `/.well-known/tdmrep.json`, plus the human-readable
-  `/tdm-policy/` page. `.raw` is the exact served bytes; unlike a
-  Note record there is no `payload` and no `sn-normalize-v1` pass —
+  `/license.xml` and `/.well-known/tdmrep.json`, the human-readable
+  `/tdm-policy/` page, and the script `/webmcp/bridge.js` (`webmcp-bridge`).
+  `.raw` is the exact served bytes; unlike a Note record there is no `payload`
+  and no `sn-normalize-v1` pass —
   `content_hash` is the plain SHA-256 of those bytes, the Ed25519 signature is
   over the same bytes, and `.ots` is the detached proof over `content_hash`.
 - `rights-evidence/<uuid>/v1.{json,ots}`: one record per crawler family per
@@ -89,20 +98,30 @@ note's DOI for the note, the ledger's for the chain it sits in.
   as `./rights-evidence-checks.mjs`: no imports and no Node globals, so the
   provenance worker runs the same `evidenceDivergences()` before it signs and
   refuses a record this ledger would reject.
-- `index.json` + `verify-coverage.mjs` — one coverage row per public Note and
-  live-site gap detection.
+- `retractions/<uid>/v<version>.{json,ots}`: signed, anchored statements that an
+  earlier record was wrong. The retracted record stays where it was published;
+  `verify-retractions.mjs` verifies the retraction and that the retracted file is
+  still there.
+- `retired-subjects.json` and `misfiled-records.json`: declared exceptions to the
+  coverage check, each with a date and a reason. The first lists subjects that
+  are no longer Notes, the second a record filed in the wrong directory and
+  published again, byte for byte, in the right one.
+- `index.json` + `verify-coverage.mjs`: one coverage row per public Note, signed
+  Page and rights signal, and live-site gap detection for Notes.
 - `keys/key-history.json` + `verify-key-history.mjs` — key lifecycle and
   transition verification; DNS and HTTPS carry independent off-repo pins.
 - `normalize/sn-normalize-v1.mjs` — the JS reference implementation of the
   `sn-normalize-v1` content-normalization algorithm. **Authoritative for
-  third-party verifiers** — guaranteed byte-identical to the PHP source of
-  truth (`inc/provenance-core.php`'s `sn_prov_normalize_v1()` in the plugin
-  repo) by `normalize/parity.test.mjs`.
+  third-party verifiers**. `normalize/parity.test.mjs` compares it byte for byte
+  with the PHP source of truth (`inc/provenance-core.php`'s
+  `sn_prov_normalize_v1()` in the plugin repo) when that repo is checked out
+  beside this one; without it, as in CI, those comparisons are skipped.
 - `pending.json` — the Worker's sweep work queue:
   `{note_uid, version, path, kind, queued_at}` for every record whose OTS proof
-  hasn't yet been confirmed on-chain. `kind` is `note`, `rights-signal`, or
-  `key-fingerprint`. `queued_at` is an ISO-8601 timestamp; entries written
-  before it was introduced carry none and are age-unknown rather than fresh.
+  hasn't yet been confirmed on-chain. `kind` is `note`, `page`, `rights-signal`,
+  `rights-evidence`, `retraction`, `countersignature` or `key-fingerprint`.
+  `queued_at` is an ISO-8601 timestamp; entries written before it was introduced
+  carry none and are age-unknown rather than fresh.
 - `verify.mjs` + `verify/` — the one-command trustless verifier
   (`node verify.mjs <note_uid>`, or `npm run verify -- <note_uid>`): recompute
   the canonical hash via `normalize/canonical-json.mjs`, verify the Ed25519
@@ -252,11 +271,11 @@ impossible.
 
 ## Why "bot-written"
 
-The write path is a scoped, fine-grained GitHub PAT
+The Worker's write path is a scoped, fine-grained GitHub PAT
 (`Contents: Read and write` on this repo only) held only by the Worker.
 Records are committed atomically (blob → tree → commit → ref, GitHub's Git
 Data API) so a `vN.json` and its `vN.ots` never land as two separate,
-observable commits. Nothing here is meant to be edited by hand.
+observable commits. No record is meant to be edited by hand.
 
 ## Algorithm versioning
 
@@ -276,7 +295,6 @@ both left it outside the record and broke byte-equality page verification
 (the rendered page shows it; the payload didn't). v2 output is
 byte-identical to v1 for any content with no such block, so no existing
 record re-signs. `verify.mjs` picks the implementation from the record's
-own `payload.algo` and refuses unknown algo names outright. Parity with the
-authoritative PHP (`sn_prov_normalize_v2()`) is proven by
-`normalize/sn-normalize-v2.test.mjs`'s live-PHP oracle, the v1 suite's
-mechanism.
+own `payload.algo` and refuses unknown algo names outright.
+`normalize/sn-normalize-v2.test.mjs` compares v2 with the authoritative PHP
+(`sn_prov_normalize_v2()`) the way the v1 suite does, under the same condition.

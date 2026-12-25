@@ -2,12 +2,13 @@
 
 ## What you are trusting when you run this
 
-Not the site. Every check below runs from the files in your clone: the
-records, the keys, the proofs, and the verifier itself are all in front of
-you, readable before you run anything. The only network call the per-note
-verifier makes is one public block-explorer lookup for a Bitcoin header —
-and you can point it at any explorer you prefer, or check the header by any
-independent means.
+Not the site. The records, the keys, the proofs, and the verifier itself are
+all in your clone, readable before you run anything. The per-note verifier reads
+the network only to look up a Bitcoin block header on one public explorer,
+Blockstream, and you can check that header by any independent means. The checks
+that compare the ledger with the site also read the site, because that is what
+they check: `--from-page`, `verify-pages.mjs`, `verify-coverage.mjs` and
+`verify-key-pins.mjs`, which reads DNS too.
 
 What you ARE trusting: the code in this repository (a few small files —
 read them), your Node runtime, and one block-header source. That is the
@@ -22,7 +23,7 @@ npm ci
 npm test
 node verify-records.mjs
 node verify.mjs <note_uid>
-node verify.mjs --from-page https://juanlentino.com/notes/<slug>/ <note_uid>
+node verify.mjs --from-page https://juanlentino.com/notes/<slug>/ <note_uid> <version>
 node verify.mjs genesis
 node verify-genesis.mjs
 node verify-key-history.mjs
@@ -34,7 +35,11 @@ node verify-pages.mjs
 `verify.mjs` recomputes the signed bytes, verifies Ed25519, parses the detached
 OTS proof, requires the proof's embedded starting digest to equal
 `content_hash`, and compares its Merkle commitment with the real Bitcoin block
-from Blockstream. It exits nonzero on any failure. `verify-records.mjs` applies
+from Blockstream. It exits nonzero on any failure. It checks version 1 unless you
+add a version number after the id; the page carries the newest version, the one
+`index.json` names, so give `--from-page` that number.
+
+`verify-records.mjs` applies
 the offline hash, signature, OTS-digest, and confirmed-block-height checks to
 every indexed standalone record in one command. `verify-pages.mjs` runs the same
 served-page proof as `--from-page` across every indexed Note in one pass and
@@ -42,10 +47,13 @@ reports how many needed the `.json` twin because the page had lost whitespace.
 
 ## What the signature attests — and what it does not
 
-A passing run proves four things: the record's bytes are unchanged since they
-were signed, the signature verifies against the independently pinned key, the
-content existed no later than the Bitcoin block its OTS proof commits to, and
-the page the site serves still reproduces the signed content exactly.
+A passing `--from-page` run, together with passing runs of
+`verify-key-history.mjs` and `verify-key-pins.mjs`, proves four things: the
+record's payload is unchanged since it was signed, the signature verifies
+against the independently pinned key, the content existed no later than the
+Bitcoin block its OTS proof commits to, and the page the site serves still
+reproduces the signed content, except for the whitespace loss described under
+"Content and page verification".
 
 What it does not prove, said plainly: that a person applied a key by hand over
 these words. The private key is a Cloudflare Worker secret (see "Pin the key
@@ -114,8 +122,9 @@ inserted, deleted, or reordered non-whitespace character on either public
 surface fails.
 
 For ordinary records, `content_hash` is SHA-256 of recursive sorted-key compact
-JSON for `payload` (UTF-8, unescaped slash and Unicode). The same canonicalizer
-is tested byte-for-byte across PHP, ledger JS, and Worker JS.
+JSON for `payload` (UTF-8, unescaped slash and Unicode).
+`normalize/canonical-json.test.mjs` compares this canonicalizer byte for byte
+with the plugin's PHP when the plugin repo is checked out beside this one.
 
 Genesis is the explicit exception to the hash convention: `content_hash` is
 the Merkle root because the OTS commits to that root. Its Ed25519 signature is
@@ -155,9 +164,9 @@ They must agree on:
 - raw-key SHA-256 `973e572578919916d93bbe37dbf3a3539b4e1bc1b19d235a7610cc734cae674a`
 
 `verify-key-history.mjs` also verifies that every declared key introduction
-points to a correctly signed and hashed fingerprint record. Once the two public
-off-repo surfaces are live, `verify-key-pins.mjs` requires DNS, HTTPS, and
-`key-history.json` to agree exactly.
+points to a correctly signed and hashed fingerprint record.
+`verify-key-pins.mjs` requires DNS, HTTPS, and `key-history.json` to agree
+exactly.
 
 The private key is a Cloudflare Worker secret and is never committed. The
 current fingerprint has its own signed OTS record at
@@ -168,10 +177,14 @@ record their effective boundary without invalidating signatures made before it.
 ## Coverage
 
 `node verify-coverage.mjs` enumerates the public WordPress note collection and
-requires every live slug to have one unique `index.json` row with a confirmed
-genesis or per-note Bitcoin anchor. The success line is `N/N anchored, 0 gaps`,
-where `N` is the number of Notes the live site currently publishes; any live
-slug missing from `index.json` fails as a gap. Use `--offline` to validate only
+requires every live slug to have one unique `index.json` row with a genesis or
+per-note Bitcoin anchor. Two waits pass and are named in the output: an anchor
+still pending within 72 hours of the Note's publication, and a Note published
+less than 2 hours ago that has no row yet. After that, an unconfirmed anchor
+fails, and a live slug missing from `index.json` fails as a gap. The success
+line is `N/N anchored, 0 gaps`, where the second `N` is the number of Notes the
+live site currently publishes and the first leaves out Notes that have no row
+yet. Use `--offline` to validate only
 the committed manifest. CI runs it with `--offline` on branch and pull request
 runs, which make no request to the site, and live on a push to `main`, the
 daily schedule and a manual dispatch. Offline, one lag is tolerated and named: a record
@@ -179,13 +192,14 @@ the Worker's anchor sweep confirmed while the committed index row still says
 pending with no block (the next live run rebuilds the index). Any other
 disagreement between a row and its record still fails.
 
-It also checks each indexed row against `notes/<uid>/v1.json` itself, so a
+It also requires each indexed row to name the newest version on disk and checks
+the row against that record (`notes/<uid>/v<version>.json`), so a
 `content_hash` or OTS mirror (`standalone_ots_status` /
 `standalone_bitcoin_block`) that has fallen behind the record fails the run.
-This matters because a sweep that confirms a proof rewrites the record only:
-whoever runs one must rebuild the index with `node scripts/build-index.mjs` and
-commit it alongside, or the next verification fails with a stale-index error
-naming the slug. Both checks are offline.
+This matters because a sweep that confirms a proof rewrites the record only. The
+next live run of the verification workflow on `main` rebuilds the index and
+commits it when it changed; `node scripts/build-index.mjs` rebuilds it by hand.
+Both checks are offline.
 
 ## Rights evidence
 
