@@ -2,7 +2,7 @@
 
 ## 2026-12-24: `verify.mjs` verifies signed pages, and the index reads the whole list
 
-- `verify.mjs --from-page` reads the page's `.json` twin when a served page lost only whitespace, the source `verify-pages.mjs` already uses.
+- `verify.mjs --from-page` reads the page's `.json` twin when a served page lost only whitespace, the source `verify-pages.mjs` already uses. `VERIFY.md` names that source.
 - `node verify.mjs <id>` verifies signed pages as well as notes.
 - The index builder and the coverage check read every part of the site's list of notes, so the index stays complete past 100 notes.
 - The rights-signal check requires the `webmcp-bridge` surface, like the other four.
