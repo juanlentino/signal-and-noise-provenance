@@ -1093,10 +1093,10 @@
     {
       "slug": "tdm-policy",
       "url": "https://juanlentino.com/tdm-policy/",
-      "version": 9,
-      "content_hash": "24c2ba599add41fa6410279af82601426d959c889965ee72c0805ca29238b474",
-      "ots_status": "confirmed",
-      "bitcoin_block": 967762
+      "version": 10,
+      "content_hash": "14ae060115a77d102ba45ff62713549f57c3b3923b7d32eef203cafa846c190d",
+      "ots_status": "pending",
+      "bitcoin_block": null
     },
     {
       "slug": "tdmrep-json",
@@ -1109,10 +1109,10 @@
     {
       "slug": "webmcp-bridge",
       "url": "https://juanlentino.com/webmcp/bridge.js",
-      "version": 5,
-      "content_hash": "aebb3b6755a16f045d742e4744ce2621988af9eb27be9bb3039cc75de8984fd3",
-      "ots_status": "confirmed",
-      "bitcoin_block": 967489
+      "version": 6,
+      "content_hash": "aa9905b5628bd7d3029dcb745a650fd919a4413e688926091ac0273a8bd93b0a",
+      "ots_status": "pending",
+      "bitcoin_block": null
     }
   ]
 }
