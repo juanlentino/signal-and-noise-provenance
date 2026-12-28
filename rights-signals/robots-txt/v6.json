@@ -1,0 +1,16 @@
+{
+  "slug": "robots-txt",
+  "url": "https://juanlentino.com/robots.txt",
+  "content_hash": "ced0704b39ff8bd3905cea312ee392eb52d8abba43b2138b344f9aed3b450ea5",
+  "signature": "JsWhoTX7DTh7P1Jr+s90xPr5LUyDHStleql8zi9k8UCfqZaLVu1GqWxibcYaPUSKT5lszp3DdoJar9hx6KUaCA==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org",
+      "bob.btc.calendar.opentimestamps.org",
+      "finney.calendar.eternitywall.com",
+      "btc.calendar.catallaxy.com"
+    ]
+  }
+}
