@@ -1,0 +1,16 @@
+{
+  "slug": "license-xml",
+  "url": "https://juanlentino.com/license.xml",
+  "content_hash": "9dd627c4b1d144716f116f932c54c44dc6bd03e5bfb7846f3c2e384f1237bf30",
+  "signature": "WXBUtMXKxIFCUJ3VFwFYEB+FVLarwbXXf5atwFZiwVbxn1jTOLxQ0ncdM1jZ/OnZyJMDFMUVEyP+0Lh8Ifs6CA==",
+  "pubkey_id": "sn-ed25519-2026-07",
+  "ots": {
+    "status": "pending",
+    "calendars": [
+      "alice.btc.calendar.opentimestamps.org",
+      "bob.btc.calendar.opentimestamps.org",
+      "finney.calendar.eternitywall.com",
+      "btc.calendar.catallaxy.com"
+    ]
+  }
+}
