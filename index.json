@@ -1009,6 +1009,19 @@
       "anchored_version": 1,
       "standalone_ots_status": "confirmed",
       "standalone_bitcoin_block": 980822
+    },
+    {
+      "note_uid": "75c75449-8cee-47cb-bfd9-c43e6ec91397",
+      "slug": "an-ai-label-works-until-everyone-needs-it",
+      "title": "An AI label works until everyone needs it",
+      "published_at": "2026-12-28T11:11:04Z",
+      "anchor": "per-note",
+      "version": 1,
+      "content_hash": "71f27510291ce4efdad4e655563dfc74f2fc354edd4921f14c14ed6b69c6ab76",
+      "ots_status": "pending",
+      "anchored_version": 1,
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     }
   ],
   "pages": [
@@ -1079,24 +1092,24 @@
       "url": "https://juanlentino.com/license.xml",
       "version": 4,
       "content_hash": "9dd627c4b1d144716f116f932c54c44dc6bd03e5bfb7846f3c2e384f1237bf30",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 981988
     },
     {
       "slug": "robots-txt",
       "url": "https://juanlentino.com/robots.txt",
       "version": 6,
       "content_hash": "ced0704b39ff8bd3905cea312ee392eb52d8abba43b2138b344f9aed3b450ea5",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 981988
     },
     {
       "slug": "tdm-policy",
       "url": "https://juanlentino.com/tdm-policy/",
       "version": 11,
       "content_hash": "4708a686692cd47da001daf4cbce5385e645996020556a1bb7a7d33f40d3902b",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 981988
     },
     {
       "slug": "tdmrep-json",
