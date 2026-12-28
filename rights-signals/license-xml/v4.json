@@ -5,12 +5,13 @@
   "signature": "WXBUtMXKxIFCUJ3VFwFYEB+FVLarwbXXf5atwFZiwVbxn1jTOLxQ0ncdM1jZ/OnZyJMDFMUVEyP+0Lh8Ifs6CA==",
   "pubkey_id": "sn-ed25519-2026-07",
   "ots": {
-    "status": "pending",
+    "status": "confirmed",
     "calendars": [
       "alice.btc.calendar.opentimestamps.org",
       "bob.btc.calendar.opentimestamps.org",
       "finney.calendar.eternitywall.com",
       "btc.calendar.catallaxy.com"
-    ]
+    ],
+    "bitcoin_block": 981988
   }
 }
