@@ -181,6 +181,13 @@
       "path": "notes/10bc8a21-fe13-41b4-a6a5-f63ed3597e7e/v3",
       "kind": "note",
       "queued_at": "2026-12-31T17:35:35.065Z"
+    },
+    {
+      "note_uid": "4880499e-cb88-4b38-bcdd-686799f35879",
+      "version": 4,
+      "path": "notes/4880499e-cb88-4b38-bcdd-686799f35879/v4",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:35:41.003Z"
     }
   ]
 }
