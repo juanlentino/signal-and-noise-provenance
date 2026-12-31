@@ -1051,20 +1051,20 @@
       "kind": "page",
       "slug": "over-detection",
       "title": "Provenance Over Detection",
-      "version": 2,
-      "content_hash": "9633ab43dc3b313db14256a3bea9bed9be567cd25e127635b990745bae482c06",
-      "ots_status": "confirmed",
-      "bitcoin_block": 973140
+      "version": 3,
+      "content_hash": "844395c1a96b1748ff44e2fcca3bd9c1bc58aa8c99608346900dff993d18e9b1",
+      "ots_status": "pending",
+      "bitcoin_block": null
     },
     {
       "note_uid": "9d49e140-10a2-4c62-943e-e98270fe09d2",
       "kind": "page",
       "slug": "provenance",
       "title": "On Provenance",
-      "version": 8,
-      "content_hash": "7ec3cfe562148219374d7845f6389d49ee0da0c29eeb3a3f3b415e0bd9cb3a4f",
-      "ots_status": "confirmed",
-      "bitcoin_block": 971262
+      "version": 9,
+      "content_hash": "fa076c95ed9fb479dd49274f68e99af506416daea359eb716a879cb0a5cc2747",
+      "ots_status": "pending",
+      "bitcoin_block": null
     },
     {
       "note_uid": "a51872f0-7b1c-4d25-89f4-3331791ca68c",
@@ -1081,10 +1081,10 @@
       "kind": "page",
       "slug": "without-institutions",
       "title": "Provenance Without Institutions",
-      "version": 1,
-      "content_hash": "b8d8b206cda680d72e5603adde81c0f3e04bc5a1563ed8daeb6ad940cd1ae248",
-      "ots_status": "confirmed",
-      "bitcoin_block": 967020
+      "version": 2,
+      "content_hash": "af97cd687c10d6d9829efd6e84da745e30c46a779309ea45a4aeb60bd53989b2",
+      "ots_status": "pending",
+      "bitcoin_block": null
     }
   ],
   "rights_signals": [
