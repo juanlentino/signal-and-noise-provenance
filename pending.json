@@ -27,6 +27,13 @@
       "path": "pages/5acfdf1d-5894-4353-bdd4-a2425ef21ef4/v2",
       "kind": "page",
       "queued_at": "2026-12-31T17:31:27.942Z"
+    },
+    {
+      "note_uid": "ef402571-9600-42fd-a00f-9bcf831d6e0b",
+      "version": 2,
+      "path": "notes/ef402571-9600-42fd-a00f-9bcf831d6e0b/v2",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:31:49.041Z"
     }
   ]
 }
