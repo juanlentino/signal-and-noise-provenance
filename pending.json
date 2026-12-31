@@ -328,6 +328,13 @@
       "path": "notes/d95be039-064b-482f-b94c-caa581bc808a/v5",
       "kind": "note",
       "queued_at": "2026-12-31T17:40:11.124Z"
+    },
+    {
+      "note_uid": "9fae8738-5f02-49a7-b2d3-8b512abfd28c",
+      "version": 3,
+      "path": "notes/9fae8738-5f02-49a7-b2d3-8b512abfd28c/v3",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:40:19.162Z"
     }
   ]
 }
