@@ -83,6 +83,13 @@
       "path": "notes/fb3d0eb3-0e29-4655-a20c-08c32de9a8c0/v2",
       "kind": "note",
       "queued_at": "2026-12-31T17:32:38.262Z"
+    },
+    {
+      "note_uid": "a776f4ac-44f3-4606-ba21-74e9f4ad3aa7",
+      "version": 4,
+      "path": "notes/a776f4ac-44f3-4606-ba21-74e9f4ad3aa7/v4",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:32:44.266Z"
     }
   ]
 }
