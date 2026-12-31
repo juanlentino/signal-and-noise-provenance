@@ -8,13 +8,13 @@
       "title": "Why C2PA isn't enough for music",
       "published_at": "2026-04-25T04:07:07Z",
       "anchor": "genesis",
-      "version": 3,
-      "content_hash": "db13de07dc4d1acdcfeea338914036a51c20328f703dd60088c0b9eee8b058ac",
+      "version": 4,
+      "content_hash": "c2ab02fc0de07b65bc2447770ff531178f02d08530857016e3320ecbae8dffea",
       "leaf_hash": "f850dc9f348a3957474b94489251a7900ce0874211e549b6fa9a5b41b298684f",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971793
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "3851b2f3-ac70-4df7-89e7-ddee54ceadd2",
@@ -78,13 +78,13 @@
       "title": "Verifying the artist isn't enough",
       "published_at": "2026-05-09T22:33:32Z",
       "anchor": "genesis",
-      "version": 5,
-      "content_hash": "233cdae901289f1798bd546d1c88c03f1037bafb0d862b3d5bb12ef7511ba3b0",
+      "version": 6,
+      "content_hash": "cc11367b79025a0f320dc8228dbb23ffc6abd74229eb32218c53fc4fdcfb1a69",
       "leaf_hash": "6bea3b91d6bfa6aa9dd37cfaf4b87523962e032fdcc148c38f772ac2464c23ed",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 973141
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "1059fb8d-2602-45a7-912e-18f463c7146d",
@@ -92,13 +92,13 @@
       "title": "Music's billion-dollar metadata problem",
       "published_at": "2026-05-12T16:33:00Z",
       "anchor": "genesis",
-      "version": 3,
-      "content_hash": "25e35b2947ae38c93993d08701924c432e00c191318ea7247d7b2e9a94f7f9d3",
+      "version": 4,
+      "content_hash": "136fca619b0209c151763baf7068fcae7ddc229b190dd057b392e9764053f6d3",
       "leaf_hash": "951f161acbb4a2ddda3143f9ac8d86fa9eb8eb99eda3e086ff824e2428f86248",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 970670
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "37808493-429c-48d0-9fa6-767f4b673d26",
@@ -120,13 +120,13 @@
       "title": "Five layers, one system",
       "published_at": "2026-05-19T20:14:00Z",
       "anchor": "genesis",
-      "version": 4,
-      "content_hash": "2719325478b584ed395119baec262c5278e89e048a22e20c02a986933f157d7d",
+      "version": 5,
+      "content_hash": "fba8929b87be8ebd6278ab7ccd1fbf074c83aef8f872e2777e8d694f8a45d528",
       "leaf_hash": "4086d94c946b1d911fb8b5afb1d31fbb6d5b16c9d7f169f89d1bcc079bb362d3",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 973141
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "5bc0e8fc-94e5-4891-a123-5fc3574e8ac9",
@@ -162,13 +162,13 @@
       "title": "Falsifiability is the line",
       "published_at": "2026-05-27T19:24:00Z",
       "anchor": "genesis",
-      "version": 5,
-      "content_hash": "7036af92caf39882228e098854f207774828b64edd1860dc98c5c6f3fa121362",
+      "version": 6,
+      "content_hash": "5987f523d9d0029d2aadcb8888a97877e6ae303a0621832d5d7cc26b04fcb8bc",
       "leaf_hash": "964150870dc7ea8f9df37c11de1095dcead674d2fcd2761779c81b6efe23e7cf",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 973141
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "5c3d0e61-0f95-4bd4-b665-41571fdad1a3",
@@ -176,13 +176,13 @@
       "title": "Signing the inputs at the source",
       "published_at": "2026-05-30T13:14:00Z",
       "anchor": "genesis",
-      "version": 3,
-      "content_hash": "8407e6e51fe1b156e6045b7ba3b8fc55c0a8563b3c46c2a6c31bbd14993309f7",
+      "version": 4,
+      "content_hash": "510c4cf367accb40d84eff708998a55afdcc5a54560fb7f0e26da4d4ac5b8468",
       "leaf_hash": "94561986122ffbd421577644227f2e2c99692569da8d5a2db9c65f02f1989fa8",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 968433
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "45d2204d-7d65-4d63-94f8-2caa25acdd82",
@@ -204,13 +204,13 @@
       "title": "Who vouches for the independent artist?",
       "published_at": "2026-06-11T21:23:39Z",
       "anchor": "genesis",
-      "version": 3,
-      "content_hash": "4efffede125024463e43f7ffb6115396b77a50e243bfc8d05cf07c85647aafe2",
+      "version": 4,
+      "content_hash": "437571e3e51304739a766e11161513847b1bfd681a9d3a8ca752f2941330f2c9",
       "leaf_hash": "b8c2c9983cc5a02aa63e05c0ef064c420d9f9857aa1666779c05929442463431",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 965103
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "9519209a-7a01-405e-8de7-d291b80fafd4",
@@ -232,13 +232,13 @@
       "title": "The seat was never given",
       "published_at": "2026-06-26T11:18:00Z",
       "anchor": "genesis",
-      "version": 2,
-      "content_hash": "13a7e9554fe5ddee3c242c825dad2c7494f5decab937e4d88fab7007d9609007",
+      "version": 3,
+      "content_hash": "ddbb730cf29897e7df67c821777a55137e3102fdd8255e5633f10766cbb2cc64",
       "leaf_hash": "560b1873485b4dfb21e91cc8e6fd8a975e2dfb7856e647602d80de861b6dc255",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971906
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "7e1bb548-735e-4350-aa2c-d0ce4093c538",
@@ -246,13 +246,13 @@
       "title": "Open standards or no standards",
       "published_at": "2026-06-30T13:57:00Z",
       "anchor": "genesis",
-      "version": 6,
-      "content_hash": "f75df6cf5d2dad8744371d06e765bfb6874a4f471ad06ce4d3ec5f373e9d46d2",
+      "version": 7,
+      "content_hash": "786b323bd264d74ce27006c570c20b89b2393b596f7562bcbb3da7a050dfe78d",
       "leaf_hash": "de3635fcc30bb568b330d3203ab6041fa725d55fc2dead8f23137e56fcde74c7",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971884
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "b1d2f576-ef1d-4ac0-b30a-4ce93b11bc90",
@@ -260,13 +260,13 @@
       "title": "The court found the floor",
       "published_at": "2026-07-03T19:06:12Z",
       "anchor": "genesis",
-      "version": 3,
-      "content_hash": "741c79eac4c4d0b7d0bddc620df543df54f198289ab40a3492cc16470582c891",
+      "version": 4,
+      "content_hash": "7faab2b8c32925b9a3469230d566c8d24a1040b03acbf95c58da3212f2073fa2",
       "leaf_hash": "07028fd5811af7416ab24cee470bbe62440658d3bdedf1ad1993e0ef8ea9cc5e",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971808
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "8d448df2-db53-4c45-932f-06e3d69716c2",
@@ -288,13 +288,13 @@
       "title": "The unlabeled majority",
       "published_at": "2026-07-10T15:19:01Z",
       "anchor": "per-note",
-      "version": 3,
-      "content_hash": "730c7f6f524997346680c91e6b2f7bc69468d47c8334c30a085c9ca8fab0c674",
+      "version": 4,
+      "content_hash": "153f2c33851f4a77432f3524382a78a36933b04b01fd3dc4c539db2fcba8870e",
       "bitcoin_block": 970670,
       "ots_status": "confirmed",
       "anchored_version": 3,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 970670
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "b89d5f64-194d-42cc-ae18-696efda7662a",
@@ -316,13 +316,13 @@
       "title": "Where provenance has to live",
       "published_at": "2026-07-17T20:23:00Z",
       "anchor": "per-note",
-      "version": 3,
-      "content_hash": "9e36aed3f3a502ad20ca18d83263d4afa787fab1376a25c193cb57938d0eebcc",
+      "version": 4,
+      "content_hash": "58b5b04c0d6a12c32a7833c8a6bcf9cc02dfdd7eb7c96f2fe776cdc74e732b26",
       "bitcoin_block": 971879,
       "ots_status": "confirmed",
       "anchored_version": 3,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971879
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "15240786-b0b0-4936-8998-b4c60854732e",
@@ -330,13 +330,13 @@
       "title": "Provenance as a CFO problem",
       "published_at": "2026-07-21T14:53:00Z",
       "anchor": "per-note",
-      "version": 4,
-      "content_hash": "4977489245d2c4f1976cb2a3ab2528aa0457c1d2a8bab99a09a9a53fd8fc6338",
+      "version": 5,
+      "content_hash": "8932052cd3a2dd8569f43f53972aa5eeda6ad902300f4f4942cdd0b389641617",
       "bitcoin_block": 968433,
       "ots_status": "confirmed",
       "anchored_version": 4,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 968433
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "0ab100ea-492a-41cd-9b1e-b9d3790c2903",
@@ -386,13 +386,13 @@
       "title": "Better models erase the evidence",
       "published_at": "2026-08-02T21:43:15Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "b2fd0af918ff9deec87205c66b0e76a2052d1c7ff376d02f2cacd7f4f9719236",
+      "version": 3,
+      "content_hash": "3f091a139724215a9df150851de8c6167e4514a4cc52567892c4d15cd9772f66",
       "bitcoin_block": 971808,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971808
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "77468383-8bdb-4c24-a6b0-18e62b812cdb",
@@ -400,13 +400,13 @@
       "title": "The pen is not the notary",
       "published_at": "2026-08-05T11:28:00Z",
       "anchor": "per-note",
-      "version": 3,
-      "content_hash": "205ee1deb1a7964ba7772013d49d1484414dd00d8bd34445ee020212b7266844",
+      "version": 4,
+      "content_hash": "e93cc252dce744ac2927ab46fe2e4d65664fc10fc420ce076378d5d11edea86e",
       "bitcoin_block": 971796,
       "ots_status": "confirmed",
       "anchored_version": 3,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971796
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "420efe27-c853-49a2-9805-3809c1a60aac",
@@ -428,13 +428,13 @@
       "title": "The label comes last",
       "published_at": "2026-08-11T13:53:00Z",
       "anchor": "per-note",
-      "version": 3,
-      "content_hash": "df5f2c7fa5de663083249ceb719508cb23e22d63ed3f1beb431d88a4416e7771",
+      "version": 4,
+      "content_hash": "dec31a82dc3f454a013a0ac6b264b853c4c55f413684b49019f37895ef8ef6e0",
       "bitcoin_block": 968433,
       "ots_status": "confirmed",
       "anchored_version": 3,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 968433
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "9ff04b24-d270-4f7d-a155-729b2842717a",
@@ -442,13 +442,13 @@
       "title": "The master never moves",
       "published_at": "2026-08-14T18:46:00Z",
       "anchor": "per-note",
-      "version": 4,
-      "content_hash": "4b0428d8f951518af7f57becad50ce6ae5e9472bafb81d14f6b527502573fa0e",
+      "version": 5,
+      "content_hash": "bb0d91e91605ace4da72c398d6b345b9feaf9d74f4b1cf9027b030fdd39bd344",
       "bitcoin_block": 971796,
       "ots_status": "confirmed",
       "anchored_version": 4,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971796
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "ddd6c01d-a269-4a44-aecb-f0a517a1ac3a",
@@ -456,13 +456,13 @@
       "title": "Payment systems pay what they can name",
       "published_at": "2026-08-18T15:41:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "558535fe5e70e258b042e264391f5bd5ad3b61f0f8750d8fd06b7adbc36856c5",
+      "version": 3,
+      "content_hash": "7384d77ff66ca47d889b7d3419946ddea31d807193037e737a2a7992ba813d24",
       "bitcoin_block": 971796,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971796
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "ef402571-9600-42fd-a00f-9bcf831d6e0b",
@@ -470,13 +470,13 @@
       "title": "The rights files nobody reads",
       "published_at": "2026-08-22T18:29:54Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "11904cabace3a8ae1e42dffc23aa4a6779c14e55cb91bf7d7b5866922c855016",
+      "version": 2,
+      "content_hash": "a258a61ef5cc07617d30a91de127d759645ffa5f7eecdbf632931614e9938c1a",
       "bitcoin_block": 963622,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 963622
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "026581ba-4754-4067-895e-8b32387f6781",
@@ -484,13 +484,13 @@
       "title": "Detection publishes the answer key",
       "published_at": "2026-08-25T19:01:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "1f9f7732f90b71e9e1e371b9acdb23ecb5077a58553e6306e649bfb6a6dc72ed",
+      "version": 3,
+      "content_hash": "c75154be9d0da53fa681e7561bbd1670d90e04c16f3861eda1d3b1acbf88956f",
       "bitcoin_block": 971796,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971796
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "b80ac83f-9c7b-47cd-9f08-0ad49a921ed9",
@@ -498,13 +498,13 @@
       "title": "An empty field says nothing",
       "published_at": "2026-08-29T14:12:08Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "f020984b5cb1ae42e44e565830aa0b947111f57004b734eb1e121d638d3af945",
+      "version": 2,
+      "content_hash": "e9b419b3a987582519b1e987924ec8f69df15308c848bb767695726a6124677f",
       "bitcoin_block": 964585,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 964585
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "1a560d3d-5224-47d4-bbbe-032254fa5fa2",
@@ -512,13 +512,13 @@
       "title": "Provenance is the wrong half",
       "published_at": "2026-09-01T13:52:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "9f6396890718d277a388199dac00d9577bfb4d054a0c68918e4467d1c839d202",
+      "version": 3,
+      "content_hash": "c06362ce5bf0b9ce71811c6c92ed8bd8d9bd7466bdd847cc99334c1ba7b2023b",
       "bitcoin_block": 971879,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971879
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "52781acb-dbaa-4337-9dfb-0cfc88c81f61",
@@ -540,13 +540,13 @@
       "title": "The signer keeps moving",
       "published_at": "2026-09-04T14:23:46Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "2d2940d2442161b0e17e93140c39e6083ed40ae135da3d3e045fa35ad715ff1d",
+      "version": 3,
+      "content_hash": "a8a77d1b008e4d5433f5bda91658fbea9482cc513e5446b94ffd53fd3eb15c37",
       "bitcoin_block": 971793,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971793
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "356d0d28-2114-4906-a8f9-8bcaf949d7e7",
@@ -554,13 +554,13 @@
       "title": "There is no test that returns human",
       "published_at": "2026-09-06T20:39:52Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "7037137d22113bfe6e6f8e7540953b45716ee3de23bcd13bc7cc0f80a04a4f0a",
+      "version": 3,
+      "content_hash": "8d5aa375b5ac9c471831bccb40035dd65fb6a9de9597083525fb474e182ffb70",
       "bitcoin_block": 970670,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 970670
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "e320a65c-958c-433b-ab7f-2189c23be95d",
@@ -568,13 +568,13 @@
       "title": "Market harm names no track",
       "published_at": "2026-09-10T19:06:01Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "30c89e9fd40ad3f04e4228fb1ffb44fadc339feb45ccb895aa979c631c9be5a9",
+      "version": 2,
+      "content_hash": "2cc58b5b5111f1ef04f56388c752f852df3f6cd7454e4172aaab090e69a59f1d",
       "bitcoin_block": 966399,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 966399
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "59704151-e71b-477f-9be9-d675d4b661ec",
@@ -582,13 +582,13 @@
       "title": "The estate cannot sign",
       "published_at": "2026-09-14T20:12:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "0ed919e45b05da330193685ff716d7e88678d958fb5756fcb68e2f224100255e",
+      "version": 3,
+      "content_hash": "29539a433338c02ac93509eae9d814e576a1722e01c335776969a16272c4bbfa",
       "bitcoin_block": 971793,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971793
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "8cf78cdb-d81f-416d-b489-2e1b03035637",
@@ -610,13 +610,13 @@
       "title": "The measuring is left to the measured",
       "published_at": "2026-09-18T13:38:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "e31cbfbe9a55b40ea66abc90514179fcf9f9da284fc5c6fec3c5930a11368762",
+      "version": 3,
+      "content_hash": "e851aeac15832a56873d98a7a73f4bc861bddef67e4e0e032f9327dbbd951961",
       "bitcoin_block": 971793,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971793
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "713d0acf-cb2b-4f6d-9b1e-9410b6ef300a",
@@ -624,13 +624,13 @@
       "title": "Nobody is paid to check",
       "published_at": "2026-09-20T15:38:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "e7b57c3736476d6ab74680b6db0a8cd37db3bf3fcd364956f0cf1b8aee6b9d27",
+      "version": 3,
+      "content_hash": "b59bcc3e098be703ece8adfbee7f5a4c9b7c70b5e2cbda9ccd6aaa836f1df975",
       "bitcoin_block": 971884,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971884
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "a4334d89-2155-44c1-9952-f774c36dd7d0",
@@ -638,13 +638,13 @@
       "title": "The free version already shipped",
       "published_at": "2026-09-22T16:15:27Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "477ed843fb6b21e86784a93fc2015cb13a3dd6eb4722a35de4cf999f56e1f0cb",
+      "version": 3,
+      "content_hash": "a4134514c2395e457b3f6a484d4824baf4bb4cfe1481e4bc5c3f24f7a4324ef0",
       "bitcoin_block": 971884,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971884
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "cf3084e2-a556-416f-8dc2-aca097a0d9e8",
@@ -652,13 +652,13 @@
       "title": "The guarantee ends at the codec",
       "published_at": "2026-09-24T14:33:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "5ddf42e8cb7f16c2032260fb031974b5ae48e88ba972afc2af8e2ce4b085d7be",
+      "version": 3,
+      "content_hash": "07af442d4b41c0f30f9a62b423842eb457f0734ad794b9121ce63e6cf359d04e",
       "bitcoin_block": 971793,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971793
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "0e69e667-9868-4cbf-998c-843041f584db",
@@ -694,13 +694,13 @@
       "title": "Before you opt in to an AI music platform",
       "published_at": "2026-10-01T22:14:00Z",
       "anchor": "per-note",
-      "version": 3,
-      "content_hash": "639699883c9ea659f7ac89519b81c6b7313797353a5ab64ac715158230279d93",
+      "version": 4,
+      "content_hash": "d9aae3444a07d30720c3dbb081194be8e280881755d3a6fd7df7a2b67cbab0ee",
       "bitcoin_block": 971884,
       "ots_status": "confirmed",
       "anchored_version": 3,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971884
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "7d682766-70e6-4af7-9eda-7d2a6ff35e09",
@@ -778,13 +778,13 @@
       "title": "Provenance has to stay refusable",
       "published_at": "2026-10-20T14:36:29Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "8b9d614964d0208c0e197790b01379353c9fafe0a99b8e2d54bf96aee69e3687",
+      "version": 2,
+      "content_hash": "bd2423d10b5a163fc0349afb72dca6ea31882f3fafa8fa401cf1988af56d238f",
       "bitcoin_block": 972344,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 972344
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "2c77b4d7-75c6-42cc-bbe9-f66ea66d0de8",
@@ -792,13 +792,13 @@
       "title": "The key stays in the drawer",
       "published_at": "2026-10-22T15:28:53Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "6a198d644fa252254b8dc4a8606cd9f7ef5598701c88980d4fdcf4415e06abc2",
+      "version": 2,
+      "content_hash": "238c49dd11cce5f0915f741cdacb0617a90a8b96f26f59ea162246371e3848a3",
       "bitcoin_block": 972632,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 972632
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "24ba73ac-8e0a-4abc-9706-b166008fec17",
@@ -806,13 +806,13 @@
       "title": "A remix inherits nothing",
       "published_at": "2026-10-24T17:06:20Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "9bf723e4330f781fa4d9a681bc17f49a171d23af44ed61ada44b41baeda2e3b0",
+      "version": 2,
+      "content_hash": "2407737a266082dcb209de8a2a2fecfcfa53792d4f8246fc5b8e33be80a3ec97",
       "bitcoin_block": 972955,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 972955
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "68ca25d8-177f-4cea-a544-10b427809313",
@@ -876,13 +876,13 @@
       "title": "The other half of the song grew 3.3 percent",
       "published_at": "2026-11-13T15:47:23Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "0f27f8a66b1d576d601d907a00e18815b39f8b65402a45d5224df0f26bf651a2",
+      "version": 3,
+      "content_hash": "e244c9af95d04c60f4f6585f593ba7c85e2b42fc438f3ee4afb8c5d21eeab3b5",
       "bitcoin_block": 975705,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 975705
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "fb3d0eb3-0e29-4655-a20c-08c32de9a8c0",
@@ -890,13 +890,13 @@
       "title": "Being read is not being cited",
       "published_at": "2026-11-17T16:37:45Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "d2423c1505e1e58eed4f7d06b3e42d5b2294828ba39f7e91979088f32809eb54",
+      "version": 2,
+      "content_hash": "38ec12fad561ec0984bcacafa36ff7a9eb4f2773175827d4d20c8489b62254e4",
       "bitcoin_block": 976316,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 976316
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "0ce95b9d-4745-4fdc-a8da-1fce06113638",
@@ -904,13 +904,13 @@
       "title": "Most of the AI crawlers were somebody else",
       "published_at": "2026-11-21T19:22:17Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "29fcd73ba5e7e3818138fcf8d52726285990d8606934e2c0b6d4eb7eff585e56",
+      "version": 2,
+      "content_hash": "9c278e9827cdd43bd0bc7d9e64f04926c9b8137fe781f40f24d471d8bc871924",
       "bitcoin_block": 976945,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 976945
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "4ed75506-cec1-4398-80fe-15304e7e2e93",
@@ -918,13 +918,13 @@
       "title": "The clock is the weak part",
       "published_at": "2026-11-25T18:18:52Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "1c860f31cc31e78f4611b7cad63e394dbcfb41795c23ab0bfd3c464092635676",
+      "version": 2,
+      "content_hash": "cd1af03a7eb52cf69a4b060ee14eeb7e9a2732d1e1a77bc3cd0b26e42e68b234",
       "bitcoin_block": 977549,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 977549
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "b7600d25-a3b7-48dc-9194-c0288b059dd5",
@@ -932,13 +932,13 @@
       "title": "Will this verify in 2046?",
       "published_at": "2026-11-29T20:10:51Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "2b53c5aea055ba6f8d64e76fb932a54944b76fea9ee18f4ae52c380ae9304a24",
+      "version": 2,
+      "content_hash": "4ce480bee37fba04d2d672ffade27ca9b36c34a53ab2ddc017b9f7c48af693c7",
       "bitcoin_block": 978116,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 978116
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "8b01b7fd-91f0-4e2b-ab3c-c87c9a8ed386",
@@ -960,13 +960,13 @@
       "title": "Credits were built for a smaller cast",
       "published_at": "2026-12-07T21:40:34Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "0f0fb1c92e33ec081346eb083c8e4fdfa676cc3946556c21ccd16e46fe41fc73",
+      "version": 2,
+      "content_hash": "30d0f0d26d4bbd2f27b45d2fc8079c31961d23054b286daf01fc9e84a8254a81",
       "bitcoin_block": 979204,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 979204
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "900cce87-b537-4a44-99aa-b8da61a26c92",
@@ -974,13 +974,13 @@
       "title": "A signed record meets an automated claim",
       "published_at": "2026-12-11T20:41:37Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "a994e577add1f39557244d5e21ef96855939d2d534eefa5b99db23ef4eb37426",
+      "version": 2,
+      "content_hash": "e063c868a2d9066278cd113c62dcb6499e6ba24f157cb4f33b01a86b9f5e0cc5",
       "bitcoin_block": 979731,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 979731
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "77a5b224-3886-4ee3-abd4-993177f4591f",
@@ -1002,13 +1002,13 @@
       "title": "Latin means three different things",
       "published_at": "2026-12-19T17:07:44Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "23be4cb547342e407cff492d1086802628bff71e8e04bac1e4f2fed08aced8e1",
+      "version": 2,
+      "content_hash": "630602da10cbe40ed8346eab3a0773b311e29c363b9a82d148f2688636c73a3c",
       "bitcoin_block": 980822,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 980822
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "75c75449-8cee-47cb-bfd9-c43e6ec91397",
@@ -1041,10 +1041,10 @@
       "kind": "page",
       "slug": "as-substrate",
       "title": "Provenance As Substrate",
-      "version": 1,
-      "content_hash": "d872f1a8fc00f140e8d2623298670462c1029a80d27b6d27867285b9d07aa5d9",
-      "ots_status": "confirmed",
-      "bitcoin_block": 966921
+      "version": 2,
+      "content_hash": "156b5c6c0f134c66ab6c88d9ab5713f098ec638ce82dd009c4952caacd9329b4",
+      "ots_status": "pending",
+      "bitcoin_block": null
     },
     {
       "note_uid": "c316c35d-f5ea-424a-a752-ef1d5feec74d",
