@@ -13,14 +13,13 @@
   "signature": "gqic3ZbqaaYp2OEzQsFvT45nubVa5O2I2Ni1w2fBMooM3F3mH7yKUKOw33asMtva0rf7WqnmchIm+q78iBVNDQ==",
   "pubkey_id": "sn-ed25519-2026-07",
   "ots": {
-    "status": "pending",
+    "status": "confirmed",
     "calendars": [
       "alice.btc.calendar.opentimestamps.org",
       "bob.btc.calendar.opentimestamps.org",
       "finney.calendar.eternitywall.com",
       "btc.calendar.catallaxy.com"
     ],
-    "bitcoin_txid": "3c4f19b7d938072f0ffbb68cbabe48162b6f2f63b5a6c13894dd7e423200ffa1",
-    "confirmations": 2
+    "bitcoin_block": 982495
   }
 }
