@@ -97,6 +97,13 @@
       "path": "notes/4ed75506-cec1-4398-80fe-15304e7e2e93/v2",
       "kind": "note",
       "queued_at": "2026-12-31T17:32:50.291Z"
+    },
+    {
+      "note_uid": "a0f8393c-9804-4780-9e77-f2d4f6b7d1ff",
+      "version": 4,
+      "path": "notes/a0f8393c-9804-4780-9e77-f2d4f6b7d1ff/v4",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:32:57.375Z"
     }
   ]
 }
