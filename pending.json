@@ -125,6 +125,13 @@
       "path": "notes/356d0d28-2114-4906-a8f9-8bcaf949d7e7/v3",
       "kind": "note",
       "queued_at": "2026-12-31T17:33:18.426Z"
+    },
+    {
+      "note_uid": "1059fb8d-2602-45a7-912e-18f463c7146d",
+      "version": 4,
+      "path": "notes/1059fb8d-2602-45a7-912e-18f463c7146d/v4",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:33:24.516Z"
     }
   ]
 }
