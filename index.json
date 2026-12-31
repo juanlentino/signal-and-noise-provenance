@@ -22,13 +22,13 @@
       "title": "Pricing in dollars from Argentina",
       "published_at": "2026-04-28T14:56:00Z",
       "anchor": "genesis",
-      "version": 2,
-      "content_hash": "5ceab98df5b7a73da3f2bf9c3c316cf72b15beee81ba46a1e24c391d6d140e76",
+      "version": 3,
+      "content_hash": "c02434fe7317949393c1308052364999eb50898d612c5e089fd84423d087b51f",
       "leaf_hash": "2873b09f9f3a31456bd431f6e6853b3fdae91b2417e42edc2c106a1b668015e1",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971879
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "d95be039-064b-482f-b94c-caa581bc808a",
@@ -36,13 +36,13 @@
       "title": "Where artist signatures live",
       "published_at": "2026-05-03T01:37:50Z",
       "anchor": "genesis",
-      "version": 4,
-      "content_hash": "d11719249d58d7c938e6e11ad2446a4557defec1abac42fd36da263f97657fff",
+      "version": 5,
+      "content_hash": "9f16a3ec38a8ffaf85986a1c10327ceb0ee0451c447209deb9c4fe6a8068103f",
       "leaf_hash": "659caca9a017b9e4183fee38154be111936a67c82e61e42a67ef9187be3a4953",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971879
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "dedf0479-0b1b-4551-a411-7e5840c87097",
@@ -750,13 +750,13 @@
       "title": "The honest answer now costs money",
       "published_at": "2026-10-16T13:12:00Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "0a4bb5f8ef95a6effaa7dc3e9977aeaec80fe1a1cd04415664f71711fd29c822",
+      "version": 2,
+      "content_hash": "6440454913a5569baf219b062291cd02073e8bbaa6e5bb0a581a947470aedb30",
       "bitcoin_block": 971718,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971718
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "9fae8738-5f02-49a7-b2d3-8b512abfd28c",
@@ -764,13 +764,13 @@
       "title": "The credit that has to stay private",
       "published_at": "2026-10-16T20:08:00Z",
       "anchor": "per-note",
-      "version": 2,
-      "content_hash": "89d84eff96567456a1eb094603ea90b1dac6d105089c353c6bacb67b50b3e43c",
+      "version": 3,
+      "content_hash": "015ff02bb02706dc81939f510dfa61aefcb4df896a55ebbfc7f6d3be0188103c",
       "bitcoin_block": 971793,
       "ots_status": "confirmed",
       "anchored_version": 2,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971793
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "4c48f80a-a886-4dce-9c77-36b45905ba1e",
@@ -1016,13 +1016,13 @@
       "title": "An AI label works until everyone needs it",
       "published_at": "2026-12-28T11:11:04Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "71f27510291ce4efdad4e655563dfc74f2fc354edd4921f14c14ed6b69c6ab76",
+      "version": 2,
+      "content_hash": "928ad1abdd267f0330334bf937441adeda82a86c20db7c481679bb0d0d3899a0",
       "bitcoin_block": 981997,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 981997
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     }
   ],
   "pages": [
