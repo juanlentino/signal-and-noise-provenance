@@ -293,6 +293,13 @@
       "path": "notes/1a560d3d-5224-47d4-bbbe-032254fa5fa2/v3",
       "kind": "note",
       "queued_at": "2026-12-31T17:37:24.436Z"
+    },
+    {
+      "note_uid": "4c48f80a-a886-4dce-9c77-36b45905ba1e",
+      "version": 2,
+      "path": "notes/4c48f80a-a886-4dce-9c77-36b45905ba1e/v2",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:37:34.428Z"
     }
   ]
 }
