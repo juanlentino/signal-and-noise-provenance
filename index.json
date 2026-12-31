@@ -50,13 +50,13 @@
       "title": "Provenance is for humans, not against AI",
       "published_at": "2026-05-05T16:13:00Z",
       "anchor": "genesis",
-      "version": 2,
-      "content_hash": "42ebb8f322f9dfa520b16a2fda825b5aea3f29113f449277d8bc911720a3c758",
+      "version": 3,
+      "content_hash": "1708a38bfbe8962edb87acca3f4b6a094d7771222afee890326ba4ee333923dc",
       "leaf_hash": "dbb629c8ed58314d723834980c2c0f62ff101308d7d1f0799da73779b0441fbe",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971808
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "afb6674f-befc-45af-a7a0-5bb4bc477b04",
@@ -134,13 +134,13 @@
       "title": "Detection scales the wrong way",
       "published_at": "2026-05-21T13:32:00Z",
       "anchor": "genesis",
-      "version": 5,
-      "content_hash": "0c3d3c696044362e1f8a2b493a0e24a52e1c7081630655b393dcd920bf4dc2a0",
+      "version": 6,
+      "content_hash": "9c14ac14bd432e2341a443f561d3acc4762044e164fbf8d64eef9e8bcb2a6823",
       "leaf_hash": "28318c35f93317ec926128087a02b2b33584ddc3d586613d36474077ac509f39",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 968433
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "23c62072-a277-4d09-80fc-5cca54d598d3",
@@ -148,13 +148,13 @@
       "title": "Fingerprints, not name tags",
       "published_at": "2026-05-23T14:18:00Z",
       "anchor": "genesis",
-      "version": 2,
-      "content_hash": "0fd2cc63d79b174564cfbdc085ee699f4a67da136c6b02ae6fead404242d374f",
+      "version": 3,
+      "content_hash": "ff17ef2d6e402866c3a080f320e68df1d8fd3c7e4950f8235344d8f202b7e2b1",
       "leaf_hash": "7d4144d476b6b3a34a942023e3e1b3c1af18d9c926f0d7c4abc27b730d07d1f1",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 965390
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "9f0abe29-71ed-4b6d-b3a3-ad00f06b2fc3",
@@ -274,13 +274,13 @@
       "title": "How a music file gets corrected",
       "published_at": "2026-07-07T21:14:00Z",
       "anchor": "genesis",
-      "version": 1,
-      "content_hash": "d5c277ed924e4adf442a6ee491aa3e4e0a0a55901ea3e050ebff15c5f8545a53",
+      "version": 2,
+      "content_hash": "fdf9fd4963dc679ea24b822714d0fbee6e0cd52045c54404d5f88bac7739af78",
       "leaf_hash": "8b7967f2edb6caffffc39b4b18bcdf2bddd2bb0911d4c922cd81e720d94573be",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 958897
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "a776f4ac-44f3-4606-ba21-74e9f4ad3aa7",
@@ -344,13 +344,13 @@
       "title": "Two kinds of provenance",
       "published_at": "2026-07-25T15:18:23Z",
       "anchor": "per-note",
-      "version": 5,
-      "content_hash": "7cc9470c927515e67d58dc08b8b16d5529b52e6e7b85b4af1812b0c22e43c7b0",
+      "version": 6,
+      "content_hash": "3270ef8e7253362c99c6a4292a6f7fe0750320529a1e382bd339b5ff34870ee9",
       "bitcoin_block": 971906,
       "ots_status": "confirmed",
       "anchored_version": 5,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971906
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "422f8047-09f8-42b6-83b0-6608556ede76",
@@ -372,13 +372,13 @@
       "title": "Provenance signs the claim, not the truth",
       "published_at": "2026-07-31T19:23:36Z",
       "anchor": "per-note",
-      "version": 4,
-      "content_hash": "b590fe8046d786217fad86c728864316eb1d2a6fcb9d0da7482305351f0338f3",
+      "version": 5,
+      "content_hash": "4a05744640ba4e4923eaaf1845449c5393321aa5d12463fe3bcb6aabcf658bb5",
       "bitcoin_block": 971808,
       "ots_status": "confirmed",
       "anchored_version": 4,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 971808
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "10bc8a21-fe13-41b4-a6a5-f63ed3597e7e",
@@ -680,13 +680,13 @@
       "title": "Revocation unsigns nothing",
       "published_at": "2026-09-30T14:52:00Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "079f800c0f1e5685dc6743b12eb1c887adcfca237da43ff2fb1626923b93acc5",
+      "version": 2,
+      "content_hash": "008b505c07fa9cf61d9ba7aec8e8c64411a9c66517ca4892cf2a37248abf925f",
       "bitcoin_block": 969313,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 969313
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "08396202-c963-46e8-839c-9f01d99bf0ef",
@@ -722,13 +722,13 @@
       "title": "How to trace a royalty that looks wrong",
       "published_at": "2026-10-11T16:32:49Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "e4dbd7cea086250652b640f3edf9310dfff7066bc061dd752df594dc16a63db6",
+      "version": 2,
+      "content_hash": "03c03b95692dce127f25b7bee63eee205c437a64cf07045bdae5df7ac6df6b2a",
       "bitcoin_block": 970960,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 970960
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "fdadc891-43f5-40ea-a056-fa3b5a15f5ec",
@@ -820,13 +820,13 @@
       "title": "Two valid signatures can disagree",
       "published_at": "2026-10-28T16:46:13Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "6dcc3332498f7bcade9c7bc7ade538a9ca59670b7841284fe2bcb30f2cc14bcd",
+      "version": 2,
+      "content_hash": "c66011ae9858da0ebfb7a7829f853a091d6dd484e186910feb3bdb7a05bb5c4a",
       "bitcoin_block": 973580,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 973580
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "2c35adac-e634-430e-888d-1963fffe35cc",
@@ -834,13 +834,13 @@
       "title": "When the tool signs itself",
       "published_at": "2026-11-01T15:51:53Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "67f80cc4e63346ebd9c44e423936821159c4a6dffb29d00e1bbb4075e37c0b0f",
+      "version": 2,
+      "content_hash": "34c00ded9a14b302bca1cd3bb1dc1d47e79238c25b9e2ad50afa5e15d10141be",
       "bitcoin_block": 974146,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 974146
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "f47b5f9c-40f0-4c84-a121-7629efb96a84",
@@ -988,13 +988,13 @@
       "title": "The ban failed and the definition held",
       "published_at": "2026-12-15T20:17:43Z",
       "anchor": "per-note",
-      "version": 1,
-      "content_hash": "1678e20d031bce306d378926250ca062a8f68c4769891be4456ed146bed756a5",
+      "version": 2,
+      "content_hash": "27785ecf4d8434c3539643bf1f38aff60c47ec95e6eddac7146a51b944f98444",
       "bitcoin_block": 980323,
       "ots_status": "confirmed",
       "anchored_version": 1,
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 980323
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "801b7ad4-e680-4c45-b248-b1b13709093a",
