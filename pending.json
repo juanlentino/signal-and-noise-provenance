@@ -300,6 +300,13 @@
       "path": "notes/4c48f80a-a886-4dce-9c77-36b45905ba1e/v2",
       "kind": "note",
       "queued_at": "2026-12-31T17:37:34.428Z"
+    },
+    {
+      "note_uid": "900cce87-b537-4a44-99aa-b8da61a26c92",
+      "version": 2,
+      "path": "notes/900cce87-b537-4a44-99aa-b8da61a26c92/v2",
+      "kind": "note",
+      "queued_at": "2026-12-31T17:37:43.873Z"
     }
   ]
 }
