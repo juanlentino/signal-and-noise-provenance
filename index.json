@@ -1043,8 +1043,8 @@
       "title": "Provenance As Substrate",
       "version": 3,
       "content_hash": "add1672602e64ef46fd25f7f9f31db9a91f0d2cc32f1562b2df110396513843c",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 982525
     },
     {
       "note_uid": "c316c35d-f5ea-424a-a752-ef1d5feec74d",
@@ -1053,8 +1053,8 @@
       "title": "Provenance Over Detection",
       "version": 4,
       "content_hash": "3868e46be5cebaf3034dc9605d17f2f4469b185b917e9993429840209d941b28",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 982525
     },
     {
       "note_uid": "9d49e140-10a2-4c62-943e-e98270fe09d2",
@@ -1063,8 +1063,8 @@
       "title": "On Provenance",
       "version": 10,
       "content_hash": "b5695df9be29b1bdde4dbcd74ee0ee37df82b6b2761e44865d268a3f814977b4",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 982525
     },
     {
       "note_uid": "a51872f0-7b1c-4d25-89f4-3331791ca68c",
@@ -1083,8 +1083,8 @@
       "title": "Provenance Without Institutions",
       "version": 3,
       "content_hash": "1484ebc9c9d059c0247854a3dd52a21dd3c543bd7c62bbd6fec94ccf82b629d1",
-      "ots_status": "pending",
-      "bitcoin_block": null
+      "ots_status": "confirmed",
+      "bitcoin_block": 982525
     }
   ],
   "rights_signals": [
