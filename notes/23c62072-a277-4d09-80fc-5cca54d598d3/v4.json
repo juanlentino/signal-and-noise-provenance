@@ -19,6 +19,8 @@
       "bob.btc.calendar.opentimestamps.org",
       "finney.calendar.eternitywall.com",
       "btc.calendar.catallaxy.com"
-    ]
+    ],
+    "bitcoin_txid": "bb714f4e79f13127ba3100c717b41bcd161ac7345bd9a9c1d676d0809ab1cf23",
+    "confirmations": 1
   }
 }
