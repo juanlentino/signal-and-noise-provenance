@@ -148,13 +148,13 @@
       "title": "Fingerprints, not name tags",
       "published_at": "2026-05-23T14:18:00Z",
       "anchor": "genesis",
-      "version": 3,
-      "content_hash": "ff17ef2d6e402866c3a080f320e68df1d8fd3c7e4950f8235344d8f202b7e2b1",
+      "version": 4,
+      "content_hash": "249c49332965c11c2aee59cc667a4c905d5585349612d2390ff22b28ba9a5bbb",
       "leaf_hash": "7d4144d476b6b3a34a942023e3e1b3c1af18d9c926f0d7c4abc27b730d07d1f1",
       "bitcoin_block": 957359,
       "ots_status": "confirmed",
-      "standalone_ots_status": "confirmed",
-      "standalone_bitcoin_block": 982496
+      "standalone_ots_status": "pending",
+      "standalone_bitcoin_block": null
     },
     {
       "note_uid": "9f0abe29-71ed-4b6d-b3a3-ad00f06b2fc3",
